@@ -92,7 +92,7 @@ const Experience = [
       {
         id: 4,
         details:
-          "Designed digital marketing strategies driving platform to 1,000+ active users",
+          "Designed digital marketing strategies to support platform growth and user acquisition",
       },
       {
         id: 5,
