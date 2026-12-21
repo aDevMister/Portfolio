@@ -19,10 +19,10 @@ const Projects = [
       "Served as Chief Engineer for an AI-powered platform generating unique brand names and checking domain availability. Built with Next.js, React, TypeScript, and OpenAI API. Launched MVP in 8 weeks, now serving 1,000+ users with 40% retention improvement.",
     tools: "Next.js TypeScript OpenAI API Supabase Tailwind CSS Zustand",
     repo: null,
-    url: "https://ainameit.com",
+    url: null,
     img: ainameit,
     featured: true,
-    status: "live",
+    status: "development",
   },
   {
     id: 2,
@@ -34,7 +34,7 @@ const Projects = [
     url: "https://proofark.vercel.app/",
     img: proofark,
     featured: true,
-    status: "development",
+    status: "live",
   },
   {
     id: 3,
@@ -46,7 +46,7 @@ const Projects = [
     url: "https://sunnahcompanion.vercel.app/",
     img: sunnahcompanion,
     featured: true,
-    status: "development",
+    status: "live",
   },
   {
     id: 4,
