@@ -29,7 +29,7 @@ const About = ({ aos }) => {
           </p>
           <p>
             I&apos;ve served as Chief Engineer on 3 web applications, including AiNameIt an AI-powered
-            SaaS platform serving over 167+ users. Currently, I&apos;m developing ProofArk
+            SaaS platform. Currently, I&apos;m developing ProofArk
             (a certificate generator using Fabric.js) and Sunnah Companion (an Islamic learning
             platform with AI-powered features).
           </p>
