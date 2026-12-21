@@ -30,8 +30,8 @@ const Contact = () => {
           Get in Touch
         </a>
         <a
-          href="/resume.pdf"
-          download="Abdul-Qudus_Ajape_Frontend_Engineer_Resume.pdf"
+          href="/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf"
+          download="AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="btn btn-secondary"
