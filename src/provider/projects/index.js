@@ -1,15 +1,16 @@
 import purse from "../../assets/purse.png";
-import doc from "../../assets/doc.png";
 import ainameit from "../../assets/ainameit.png";
-import minidash from "../../assets/minidash.png";
-import noorspath from "../../assets/noorspath.png";
-import proofark from "../../assets/proofark.png";
-import sunnahcompanion from "../../assets/sunnahcompanion.png";
-import dobbizsignature from "../../assets/dobbizsignature.png";
-import workproof from "../../assets/workproof.png";
-import foundspec from "../../assets/foundspec.png";
-import adssembly from "../../assets/adssembly.png";
-import sabinow from "../../assets/sabinow.png";
+import ogSitecanvas from "../../assets/projects/og-sitecanvas.jpg";
+import ogFoundspec from "../../assets/projects/og-foundspec.jpg";
+import ogWorkproof from "../../assets/projects/og-workproof.jpg";
+import ogProofark from "../../assets/projects/og-proofark.jpg";
+import ogSunnahcompanion from "../../assets/projects/og-sunnahcompanion.jpg";
+import ogAdssembly from "../../assets/projects/og-adssembly.jpg";
+import ogSabinow from "../../assets/projects/og-sabinow.jpg";
+import ogTulupaydocs from "../../assets/projects/og-tulupaydocs.jpg";
+import ogDobbiz from "../../assets/projects/og-dobbiz.jpg";
+import ogNoorspath from "../../assets/projects/og-noorspath.jpg";
+import ogDashboard from "../../assets/projects/og-dashboard.jpg";
 
 const Projects = [
   {
@@ -17,10 +18,10 @@ const Projects = [
     title: "SiteCanvas - AI Open Graph Image Generator",
     details:
       "AI-powered Open Graph image generator — enter any website URL to extract its brand identity and generate professional social preview images with a live editor, platform previews and export-ready metadata.",
-    tools: "React TypeScript Tailwind CSS Canvas API Open Graph",
+    tools: "Next.js React TypeScript Tailwind CSS Canvas API",
     repo: null,
     url: "https://website-to-open-grap-dej5.bolt.host/",
-    img: ainameit,
+    img: ogSitecanvas,
     featured: true,
     status: "live",
   },
@@ -29,10 +30,10 @@ const Projects = [
     title: "FoundSpec - Product Discovery",
     details:
       "Product discovery platform that helps founders validate ideas, define scope, and generate structured product specifications before building.",
-    tools: "Unverified",
+    tools: "React TypeScript Supabase Tailwind CSS",
     repo: null,
     url: "https://foundspec-product-di-qyq3.bolt.host/",
-    img: foundspec,
+    img: ogFoundspec,
     featured: true,
     status: "live",
   },
@@ -41,10 +42,10 @@ const Projects = [
     title: "WorkProof - Proof of Work Platform",
     details:
       "Proof-of-work platform for documenting, verifying, and showcasing completed work with evidence-based records.",
-    tools: "Unverified",
+    tools: "Next.js React TypeScript Tailwind CSS",
     repo: null,
     url: "https://workproof.app",
-    img: workproof,
+    img: ogWorkproof,
     featured: true,
     status: "live",
   },
@@ -56,7 +57,7 @@ const Projects = [
     tools: "Next.js TypeScript Fabric.js Supabase Tailwind CSS Canvas API",
     repo: null,
     url: "https://proofark.vercel.app/",
-    img: proofark,
+    img: ogProofark,
     featured: true,
     status: "live",
   },
@@ -68,7 +69,7 @@ const Projects = [
     tools: "Next.js TypeScript Supabase OpenAI API Tailwind CSS",
     repo: null,
     url: "https://sunnahcompanion.vercel.app/",
-    img: sunnahcompanion,
+    img: ogSunnahcompanion,
     featured: true,
     status: "live",
   },
@@ -77,10 +78,10 @@ const Projects = [
     title: "Adssembly - Ad Creative Platform",
     details:
       "Ad creative platform for assembling, customizing, and exporting campaign creatives for digital marketing.",
-    tools: "Unverified",
+    tools: "React Vite TypeScript Supabase Tailwind CSS Framer Motion",
     repo: null,
     url: "https://adssembly.vercel.app",
-    img: adssembly,
+    img: ogAdssembly,
     featured: true,
     status: "live",
   },
@@ -89,10 +90,10 @@ const Projects = [
     title: "SabiNow",
     details:
       "Language and communication platform focused on helping users understand and express ideas naturally, without unnecessary grammar complexity.",
-    tools: "Unverified",
+    tools: "React Vite Tailwind CSS Framer Motion React Router",
     repo: null,
     url: "https://sabinow.vercel.app",
-    img: sabinow,
+    img: ogSabinow,
     featured: true,
     status: "live",
   },
@@ -104,7 +105,7 @@ const Projects = [
     tools: "Next.js JavaScript Tailwind CSS REST API",
     repo: null,
     url: "https://docs.tulupay.com",
-    img: doc,
+    img: ogTulupaydocs,
     featured: true,
     status: "live",
   },
@@ -116,7 +117,7 @@ const Projects = [
     tools: "Next.js TypeScript Tailwind CSS Framer Motion Shadcn Embla Carousel",
     repo: null,
     url: "https://dobbizsignature.vercel.app/",
-    img: dobbizsignature,
+    img: ogDobbiz,
     featured: true,
     status: "live",
   },
@@ -128,7 +129,7 @@ const Projects = [
     tools: "Next.js TypeScript Tailwind CSS Framer Motion Shadcn Embla Carousel",
     repo: null,
     url: "https://noorspath.vercel.app",
-    img: noorspath,
+    img: ogNoorspath,
     featured: true,
     status: "live",
   },
@@ -164,7 +165,7 @@ const Projects = [
     tools: "React.js Styled Components Axios Zustand",
     repo: null,
     url: "https://mini-dashboard-gray.vercel.app",
-    img: minidash,
+    img: ogDashboard,
     featured: false,
     status: "live",
   },
