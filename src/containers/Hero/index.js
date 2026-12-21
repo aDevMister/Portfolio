@@ -48,7 +48,7 @@ const Hero = ({ aos }) => {
             <br />
             I specialize in React, Next.js, JavaScript, and TypeScript, creating responsive web applications
             that are fast, accessible, and intuitive. I&apos;ve served as Chief Engineer on 3 web applications including
-            an AI-powered SaaS serving 167+ users. Whether it&apos;s integrating AI features,
+            an AI-powered SaaS platform. Whether it&apos;s integrating AI features,
             optimizing performance, or building from scratch, I focus on solutions that make a
             real impact.
             <em> If it works well and feels right, I&apos;ve done my job.</em>
