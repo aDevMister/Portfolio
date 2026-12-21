@@ -10,7 +10,6 @@ import {
   WorkedOn,
   Contact,
   Footer,
-  Stats,
 } from "./containers/index";
 import Loader from "./components/Loader";
 
