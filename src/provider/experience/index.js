@@ -70,7 +70,7 @@ const Experience = [
     id: 3,
     title: "Chief Engineer",
     company: "AiNameIt",
-    url: "https://www.ainameit.com/",
+    url: null,
     startDate: "May 2024",
     endDate: "January 2025",
     tasks: [
