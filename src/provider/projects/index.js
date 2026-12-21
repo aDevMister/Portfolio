@@ -41,10 +41,10 @@ const Projects = [
     id: 3,
     title: "WorkProof - Proof of Work Platform",
     details:
-      "Time-tracking app for freelancers and professionals to log work hours, manage projects and prove their work, with iOS and Android apps.",
+      "SaaS that keeps the people giving and doing the work aligned — share scope, photos, progress, approvals and invoices in one record per job, so clients know what is happening and you know exactly what is owed.",
     tools: "Next.js React TypeScript Tailwind CSS",
     repo: null,
-    url: "https://workproof.app",
+    url: "https://workproof-saas-appli-v4y2.bolt.host/",
     img: ogWorkproof,
     featured: true,
     status: "live",
