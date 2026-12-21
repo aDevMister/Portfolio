@@ -4,8 +4,8 @@ import { BiMenuAltRight } from "react-icons/bi";
 import { AiOutlineClose } from "react-icons/ai";
 
 // IMPORTANT: Update this path to your actual resume PDF location
-// Place your updated resume PDF in /public/resume.pdf
-const resumePath = "/resume.pdf";
+// Place your updated resume PDF in /public/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf
+const resumePath = "/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf";
 
 const navItems = (handleLink) => (
   <>
@@ -49,7 +49,7 @@ const navItems = (handleLink) => (
     </ul>
     <a
       href={resumePath}
-      download="Abdul-Qudus_Ajape_Frontend_Engineer_Resume.pdf"
+      download="AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf"
       target="_blank"
       rel="noopener noreferrer"
       className="btn btn-resume"
