@@ -24,7 +24,7 @@ const WorkedOn = ({aos}) => {
                 <h1 className='sub-heading'>Other Noteworthy Projects</h1>
 
                 <div className="other-project">
-                    {Projects?.slice(7,12).map(project => (
+                    {Projects?.slice(7).map(project => (
                         <OtherProject project={project} key={project.id} />
                     ))}
                 </div>
