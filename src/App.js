@@ -40,7 +40,6 @@ function App() {
             <About aos="fade-up" />
             <WorkedAt aos="fade-up" />
             <WorkedOn aos="fade-up" />
-            <Stats aos="fade-up" />
             <Contact />
             <Footer />
           </div>
