@@ -284,3 +284,7 @@ body .App .hero{padding-inline:max(var(--aq-gutter),calc((100vw - 120rem)/2 + va
 body .App .navbar{padding-inline:max(var(--aq-gutter),calc((100vw - 120rem)/2 + var(--aq-gutter)))}
 body .App>.container{padding-inline:var(--aq-gutter)}
 @media (max-width:768px){body .App .navbar{padding-block:1.2rem}body .App .navbar .menu-list-container{left:1.6rem;right:1.6rem;top:calc(100% + .8rem);width:auto;max-height:calc(100dvh - 9.6rem);overflow-y:auto}}
+
+body .App .project-section{padding-block:clamp(5.6rem,8vw,8.4rem)}
+@media (max-width:768px){body .App .project-section{padding-block:5.2rem}}
+a:hover .aq-icon--up{transform:translateY(-3px)}
