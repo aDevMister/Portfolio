@@ -4,17 +4,17 @@ import Projects from '../../provider/projects';
 import { ArrowUpRight } from "../../components/Icons";
 
 const caseStudyDetails = {
-  1:{problem:"Social preview images need to reflect a site’s identity and suit each platform.",approach:"Start with a website URL, extract its brand identity and refine the result in a live editor.",built:"An Open Graph image generator with platform previews and export-ready metadata.",outcome:"A clear workflow from a website URL to a share-ready social image."},
-  2:{problem:"Early product ideas need structure before teams commit to building them.",approach:"Bring idea validation, scope definition and product specification into one discovery flow.",built:"A product discovery platform with structured product-spec generation.",outcome:"A considered product brief to guide the next stage of development."},
-  3:{problem:"The people commissioning and delivering work need a shared view of each job.",approach:"Keep the scope, updates, approvals and billing together in one record per job.",built:"A work platform for sharing scope, photos, progress, approvals and invoices.",outcome:"A single, practical record that keeps clients and service providers aligned."},
-  4:{problem:"Creating a professional certificate calls for precise layout and a dependable export.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},
+  1:{problem:"Brand and website identity can get lost when teams create social previews manually.",approach:"Start with a website URL, extract its brand identity and refine the result in a live editor.",built:"A generated Open Graph image, ready to preview and export for the platforms where it will be shared.",outcome:"A clear workflow from a website URL to a share-ready social image."},
+  2:{problem:"Early product ideas are often hard to compare, scope and explain.",approach:"Bring idea validation, market research and specification generation into one guided flow.",built:"A product-discovery workspace that turns an idea into a structured, shareable brief.",outcome:"A considered product brief to guide the next stage of development."},
+  3:{problem:"Clients and tradespeople often manage quotes, updates, approvals and invoices across scattered messages.",approach:"Keep scope, photos, progress, approvals and billing together in one job record.",built:"A job-management platform for sharing scope, photos, progress, approvals and invoices.",outcome:"A single, practical record that keeps clients and service providers aligned."},
+  4:{problem:"Creating polished certificates usually means switching between design tools and manual data entry.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},
 };
 
 const services = [
-  {title:"Product web apps",description:"From discovery tools to focused SaaS experiences, I build the interface around a useful product flow."},
-  {title:"Websites & portfolios",description:"Clear, distinctive marketing sites that make the offer easy to understand and the next step obvious."},
-  {title:"Full-stack delivery",description:"Frontend work connected to the backend services, data and deployment needed to make it a real product."},
-  {title:"Interface refinement",description:"Responsive polish, interaction details and performance improvements that make an existing product feel considered."},
+  {title:"Product engineering",description:"Taking a product idea from a rough brief to a working web experience, with the frontend and backend considered together."},
+  {title:"Frontend interfaces",description:"Responsive, accessible interfaces that make complex tasks feel clear and considered."},
+  {title:"Full-stack features",description:"APIs, data models and integrations that connect the interface to the work happening behind it."},
+  {title:"Product refinement",description:"Improving an existing product’s flow, performance and details without losing what already works."},
 ];
 
 const process = [
@@ -25,7 +25,7 @@ const process = [
 ];
 
 const skillGroups = [
-  {title:"Frontend",skills:["React","Next.js","TypeScript","JavaScript","HTML & CSS","Responsive design"]},
+  {title:"Frontend",skills:["React","Next.js","TypeScript","JavaScript","Redux","Zustand"]},
   {title:"Backend & data",skills:["Node.js","Express","REST APIs","MongoDB","PostgreSQL","Supabase"]},
   {title:"Product & delivery",skills:["Product thinking","UI engineering","Git & GitHub","Vercel","Testing & debugging","Remote collaboration"]},
 ];
@@ -47,19 +47,19 @@ const WorkedOn = ({ aos }) => (
                 <span className="project-arrow" aria-hidden="true"><ArrowUpRight /></span>
               </a>
               <div className="project-meta"><span>0{index + 1}</span><span>{project.stack}</span></div>
-              <h3><a href={project.url} target="_blank" rel="noopener noreferrer">{project.title}</a></h3>
+              <h3>{project.title}</h3>
               <p className="project-summary">{project.summary}</p>
               {details && (
-                <details className="case-study">
-                  <summary>Case notes</summary>
-                  <dl>
-                    <div><dt>Problem</dt><dd>{details.problem}</dd></div>
-                    <div><dt>Approach</dt><dd>{details.approach}</dd></div>
-                    <div><dt>Built</dt><dd>{details.built}</dd></div>
-                    <div><dt>Outcome</dt><dd>{details.outcome}</dd></div>
-                  </dl>
-                </details>
+                <div className="case-study-list">
+                  <div><h3>Problem</h3><p>{details.problem}</p></div>
+                  <div><h3>Approach</h3><p>{details.approach}</p></div>
+                  <div><h3>Built</h3><p>{details.built}</p></div>
+                  <div><h3>Outcome</h3><p>{details.outcome}</p></div>
+                </div>
               )}
+              <div className="project-links">
+                <span>{project.url ? "View project" : "In development"}{project.url && <> <ArrowUpRight /></>}</span>
+              </div>
             </article>
           );
         })}
