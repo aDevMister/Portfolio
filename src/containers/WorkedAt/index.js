@@ -1,68 +1,54 @@
 import './index.css';
-import { useState } from 'react';
-
-// Component
-import Header from '../../components/Header';
-import JobDetails from '../../components/JobDetails';
-
-// Provider
+import "./modern.css";
 import experience from '../../provider/experience';
 
-const WorkedAt = ({aos}) => {
-    const [focus, setFocus] = useState(false);
-    
-    // Set default to most recent experience (highest id)
-    const sortedExp = experience.sort((a,b) => b.id - a.id);
-    const [currentId, setCurrentId] = useState(sortedExp[0]?.id || 1);
+const WorkedAt = ({ aos }) => (
+  <section
+    data-aos={aos}
+    className="experience-section"
+    id="experience"
+    aria-labelledby="experience-title"
+  >
+    <div className="section-heading">
+      <div>
+        <p className="eyebrow">Where I’ve worked</p>
+        <h2 id="experience-title">Experience.</h2>
+      </div>
+      <p className="section-intro">
+        Product and web engineering across company teams and digital products.
+      </p>
+    </div>
+    <ol className="experience-list">
+      {[...experience].sort((a, b) => b.id - a.id).map((job) => (
+        <li className="experience-item" key={job.id}>
+          <p className="experience-period">
+            {job.startDate} — {job.endDate}
+          </p>
+          <div className="experience-details">
+            <h3>{job.title}</h3>
+            {job.url ? (
+              <a
+                className="experience-company"
+                href={job.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {job.company} <span aria-hidden="true">↗</span>
+              </a>
+            ) : (
+              <p className="experience-company">{job.company}</p>
+            )}
+            <ul>
+              {job.tasks.map((task) => (
+                <li key={task.id}>{task.details}</li>
+              ))}
+            </ul>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </section>
+);
 
-    const toggleCompany = (id) => {
-        setCurrentId(id);
-        setFocus(true);
-    };
-
-    const currentExperience = sortedExp.find(data => data.id === currentId);
-    
-    if (!currentExperience) return null;
-
-    const {title, company, url, startDate, endDate, tasks, contract} = currentExperience;
-
-    return ( 
-        <section data-aos={aos} className='experience-section' id='experience'>
-            <Header label={'02.'} title={"Where I've Worked"} />
-            <div className="experience-body">
-                <div className="company-list">
-                    <ul>
-                        {sortedExp.map(value => {
-                            const {id, company} = value;
-                            const isActive = id === currentId;
-                            return (
-                                <li 
-                                    className={`${isActive ? 'active' : ''} ${focus && isActive ? 'focus' : ''}`}
-                                    key={id} 
-                                    onClick={() => toggleCompany(id)}
-                                    role="tab"
-                                    aria-selected={isActive}
-                                    tabIndex={isActive ? 0 : -1}
-                                >
-                                    {company}
-                                </li>
-                            );
-                        })}
-                    </ul>
-                </div>
-                <JobDetails 
-                    title={title}
-                    company={company}
-                    url={url}
-                    startDate={startDate}
-                    endDate={endDate}
-                    tasks={tasks}
-                    contract={contract}
-                />
-            </div>
-        </section>
-     );
-}
- 
 export default WorkedAt;
 

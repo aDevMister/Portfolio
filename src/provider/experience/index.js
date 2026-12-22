@@ -10,17 +10,17 @@ const Experience = [
       {
         id: 1,
         details:
-          "Developed responsive web applications using React, HTML5, CSS3, and JavaScript, increasing user engagement by 30%",
+          "Developed responsive web applications using React, HTML5, CSS3, and JavaScript",
       },
       {
         id: 2,
         details:
-          "Standardized UI components using Bootstrap and Tailwind CSS, improving design consistency by 20%",
+          "Standardised UI components using Bootstrap and Tailwind CSS",
       },
       {
         id: 3,
         details:
-          "Collaborated with cross-functional teams including designers and backend developers, increasing team efficiency by 25%",
+          "Collaborated with designers and backend developers on web application delivery",
       },
       {
         id: 4,
@@ -41,27 +41,27 @@ const Experience = [
       {
         id: 1,
         details:
-          "Developed company documentation website using Next.js and Tailwind CSS, improving developer onboarding by 35%",
+          "Developed a company documentation website using Next.js and Tailwind CSS",
       },
       {
         id: 2,
         details:
-          "Built reusable component library with 50+ components, reducing project development time by 20%",
+          "Built a reusable component library for consistent interface development",
       },
       {
         id: 3,
         details:
-          "Integrated RESTful APIs, collaborating with backend team to improve data consistency by 30%",
+          "Integrated RESTful APIs in collaboration with the backend team",
       },
       {
         id: 4,
         details:
-          "Optimized website performance through code splitting and caching, achieving 15% improvement in Core Web Vitals",
+          "Worked on website performance through code splitting and caching",
       },
       {
         id: 5,
         details:
-          "Conducted thorough testing and code reviews, reducing production bugs by 40%",
+          "Contributed to testing and code reviews",
       },
     ],
     contract: "Full-time",
@@ -82,17 +82,17 @@ const Experience = [
       {
         id: 2,
         details:
-          "Engineered production-grade AI integration achieving 40% improvement in user satisfaction and retention",
+          "Integrated AI capabilities into the product using the OpenAI API",
       },
       {
         id: 3,
         details:
-          "Implemented responsive UI/UX with Tailwind CSS, reducing page load time to 2.5 seconds",
+          "Implemented responsive interfaces with Tailwind CSS",
       },
       {
         id: 4,
         details:
-          "Designed digital marketing strategies to support platform growth and user acquisition",
+          "Contributed to digital marketing strategy and product discovery",
       },
       {
         id: 5,
