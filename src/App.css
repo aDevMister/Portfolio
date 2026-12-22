@@ -265,3 +265,14 @@ a:hover .aq-icon--down{transform:translateY(3px)}
 @media (max-width:480px){:root{--aq-gutter:1.8rem}.navbar .menu-list-container{left:1.2rem;right:1.2rem}}
 @media (max-width:360px){:root{--aq-gutter:1.6rem}}
 @media (prefers-reduced-motion:reduce){.aq-icon,.navbar .menu-toggle span{transition:none}}
+
+/* Correction: actual menu state class is .is-open; hero nests a second .container. */
+.navbar{z-index:1000}
+.navbar .menu-list-container.is-open{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}
+.App main{width:100%;max-width:100%;min-width:0}
+.App .hero{width:100%;max-width:100%;padding-inline:0}
+.App .hero-body.container{width:100%;max-width:none;margin-inline:0;padding-inline:0}
+.App section{width:100%;max-width:100%;min-width:0}
+.App .services-section,.App .process-section,.App .skills-section{padding-block:clamp(5.2rem,8vw,8rem)}
+.App .footer{width:100%;max-width:100%;margin-inline:0}
+@media (max-width:768px){.App .hero{padding-block:4.4rem 5.2rem}.App .services-section,.App .process-section,.App .skills-section{padding-block:4.8rem}}
