@@ -276,3 +276,11 @@ a:hover .aq-icon--down{transform:translateY(3px)}
 .App .services-section,.App .process-section,.App .skills-section{padding-block:clamp(5.2rem,8vw,8rem)}
 .App .footer{width:100%;max-width:100%;margin-inline:0}
 @media (max-width:768px){.App .hero{padding-block:4.4rem 5.2rem}.App .services-section,.App .process-section,.App .skills-section{padding-block:4.8rem}}
+
+/* App.css loads before component CSS, so these use higher specificity.
+   Hero sits outside .container: align it and the navbar to the same
+   centred 120rem content edge as every other section. */
+body .App .hero{padding-inline:max(var(--aq-gutter),calc((100vw - 120rem)/2 + var(--aq-gutter)))}
+body .App .navbar{padding-inline:max(var(--aq-gutter),calc((100vw - 120rem)/2 + var(--aq-gutter)))}
+body .App>.container{padding-inline:var(--aq-gutter)}
+@media (max-width:768px){body .App .navbar{padding-block:1.2rem}body .App .navbar .menu-list-container{left:1.6rem;right:1.6rem;top:calc(100% + .8rem);width:auto;max-height:calc(100dvh - 9.6rem);overflow-y:auto}}
