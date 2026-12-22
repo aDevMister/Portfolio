@@ -215,3 +215,53 @@ section[id] {
     word-spacing: 0;
   }
 }
+
+
+/* ============================================================
+   AbdulQudus premium responsive layer (2026)
+   One gutter for every section. Previously the container, hero,
+   contact (negative-margin breakout) and navbar each used a
+   different inset, so sections looked offset and contact was
+   not full width once the container padding changed on mobile.
+   ============================================================ */
+:root{--aq-gutter:clamp(2rem,5vw,2.4rem);--aq-ink:#171b18;--aq-paper:#f5f2eb;--aq-red:#c24f35}
+html,body{width:100%;max-width:100%;overflow-x:clip}
+body{text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+.App{width:100%;max-width:100%;overflow-x:clip}
+.App>.container{width:100%;max-width:120rem;margin-inline:auto;padding-inline:var(--aq-gutter)}
+.App>.container>*{width:100%;max-width:100%;min-width:0;margin-inline:0}
+.App img,.App svg,.App video{max-width:100%}
+/* Full-width dark contact without the old calc()/negative-margin hack */
+.App .contact-section{width:auto;margin-inline:calc(-1 * var(--aq-gutter));padding-inline:var(--aq-gutter)}
+.App .hero-section{padding-inline:0}
+.App .about-section{padding-block:clamp(4.8rem,7vw,7.2rem);min-height:0}
+.App .projects-section,.App .experience-section{padding-block:clamp(5.6rem,8vw,8.4rem)}
+.App section{scroll-margin-top:8.8rem}
+/* Navbar shares the same content edge as every section */
+.navbar{width:100%;max-width:100%;padding-inline:max(var(--aq-gutter),calc((100vw - 120rem)/2 + var(--aq-gutter)))}
+.navbar .menu-list-container.open{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}
+.navbar .menu-toggle{position:relative;z-index:30;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.navbar .menu-toggle span{transition:transform .28s ease}
+.navbar .menu-toggle[aria-expanded='true'] span:first-child{transform:translateY(3.5px) rotate(45deg)}
+.navbar .menu-toggle[aria-expanded='true'] span:last-child{transform:translateY(-3.5px) rotate(-45deg)}
+/* Signature SVG icons + premium link buttons */
+.aq-icon{width:1.15em;height:1.15em;flex:0 0 auto;display:inline-block;vertical-align:-.18em;transition:transform .25s ease}
+a:hover .aq-icon--up-right,button:hover .aq-icon--up-right{transform:translate(2px,-2px)}
+a:hover .aq-icon--right{transform:translateX(3px)}
+a:hover .aq-icon--down{transform:translateY(3px)}
+.App a,.App button{-webkit-tap-highlight-color:transparent}
+.App a:focus-visible,.App button:focus-visible{outline:2px solid var(--aq-red);outline-offset:3px;border-radius:.4rem}
+@media (max-width:1024px){:root{--aq-gutter:2.4rem}}
+@media (max-width:768px){
+  :root{--aq-gutter:2rem}
+  .navbar{padding-block:1.2rem}
+  .navbar .menu-list-container{left:1.6rem;right:1.6rem;top:calc(100% + .8rem);width:auto;max-height:calc(100dvh - 9.6rem);overflow-y:auto;border-radius:1.6rem;box-shadow:0 2.4rem 6rem rgba(23,27,24,.2)}
+  .navbar .menu-list-container li a{display:flex;align-items:center;min-height:4.8rem;padding-block:.6rem}
+  .App .hero-section{padding-block:4.8rem 5.6rem}
+  .App .about-section{padding-block:4.8rem}
+  .App .projects-section,.App .experience-section{padding-block:5.2rem}
+  .App .contact-section{padding-block:5.6rem}
+}
+@media (max-width:480px){:root{--aq-gutter:1.8rem}.navbar .menu-list-container{left:1.2rem;right:1.2rem}}
+@media (max-width:360px){:root{--aq-gutter:1.6rem}}
+@media (prefers-reduced-motion:reduce){.aq-icon,.navbar .menu-toggle span{transition:none}}
