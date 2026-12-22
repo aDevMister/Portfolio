@@ -4,65 +4,79 @@ import Projects from '../../provider/projects';
 import { ArrowUpRight } from "../../components/Icons";
 
 const caseStudyDetails = {
-  1:{problem:"Brand and website identity can get lost when teams create social previews manually.",approach:"Start with a website URL, extract its brand identity and refine the result in a live editor.",built:"A generated Open Graph image, ready to preview and export for the platforms where it will be shared.",outcome:"A clear workflow from a website URL to a share-ready social image."},
-  2:{problem:"Early product ideas are often hard to compare, scope and explain.",approach:"Bring idea validation, market research and specification generation into one guided flow.",built:"A product-discovery workspace that turns an idea into a structured, shareable brief.",outcome:"A considered product brief to guide the next stage of development."},
-  3:{problem:"Clients and tradespeople often manage quotes, updates, approvals and invoices across scattered messages.",approach:"Keep scope, photos, progress, approvals and billing together in one job record.",built:"A job-management platform for sharing scope, photos, progress, approvals and invoices.",outcome:"A single, practical record that keeps clients and service providers aligned."},
-  4:{problem:"Creating polished certificates usually means switching between design tools and manual data entry.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},
+  1:{problem:"Social preview images need to reflect a site’s identity and suit each platform.",approach:"Start with a website URL, extract its brand identity and refine the result in a live editor.",built:"An Open Graph image generator with platform previews and export-ready metadata.",outcome:"A clear workflow from a website URL to a share-ready social image."},
+  2:{problem:"Early product ideas need structure before teams commit to building them.",approach:"Bring idea validation, scope definition and product specification into one discovery flow.",built:"A product discovery platform with structured product-spec generation.",outcome:"A considered product brief to guide the next stage of development."},
+  3:{problem:"The people commissioning and delivering work need a shared view of each job.",approach:"Keep the scope, updates, approvals and billing together in one record per job.",built:"A work platform for sharing scope, photos, progress, approvals and invoices.",outcome:"A single, practical record that keeps clients and service providers aligned."},
+  4:{problem:"Creating a professional certificate calls for precise layout and a dependable export.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},
 };
 
 const services = [
-  {title:"Product engineering",description:"Taking a product idea from a rough brief to a working web experience, with the frontend and backend considered together."},
-  {title:"Frontend interfaces",description:"Responsive, accessible interfaces that make complex tasks feel clear and considered."},
-  {title:"Full-stack features",description:"APIs, data models and integrations that connect the interface to the work happening behind it."},
-  {title:"Product refinement",description:"Improving an existing product’s flow, performance and details without losing what already works."},
+  {title:"Product web apps",description:"From discovery tools to focused SaaS experiences, build the interface around a useful product flow."},
+  {title:"Marketing websites",description:"Responsive, considered websites and landing pages that make a product easier to understand."},
+  {title:"UI engineering",description:"Reusable React components, thoughtful interaction states and consistent design systems."},
 ];
 
 const process = [
-  ["01","Understand","We clarify the goal, audience and constraints so the work solves the right problem."],
-  ["02","Shape","I map the product flow and interface, then agree what belongs in the first useful version."],
-  ["03","Build","I develop in clear stages, sharing progress and decisions as the product takes form."],
-  ["04","Refine","We review the details, test the important journeys and prepare a confident launch."],
+  ["01","Understand","Align on the people, purpose and constraints behind the work."],
+  ["02","Shape","Turn the brief into a clear structure, interface direction and build plan."],
+  ["03","Build","Develop the experience in focused steps, keeping details and edge cases in view."],
+  ["04","Refine","Test across screen sizes, improve the finish and prepare the work to ship."],
 ];
 
 const skillGroups = [
-  {title:"Frontend",skills:["React","Next.js","TypeScript","JavaScript","Redux","Zustand"]},
-  {title:"Backend & data",skills:["Node.js","Express","REST APIs","MongoDB","PostgreSQL","Supabase"]},
-  {title:"Product & delivery",skills:["Product thinking","UI engineering","Git & GitHub","Vercel","Testing & debugging","Remote collaboration"]},
+  {title:"Frontend",skills:["JavaScript (ES6+)","TypeScript","React.js","Next.js","Tailwind CSS","Styled Components"]},
+  {title:"Product engineering",skills:["Supabase","RESTful APIs","Canvas API","Fabric.js","Zustand","OpenAI API"]},
+  {title:"Tools & collaboration",skills:["Git & GitHub","Figma","Postman","Vercel","Shadcn/ui","Framer Motion"]},
 ];
 
 const WorkedOn = ({ aos }) => (
   <>
-    <section data-aos={aos} className="projects-section" id="project" aria-labelledby="projects-title">
+    <section data-aos={aos} className="project-section" id="project" aria-labelledby="project-title">
       <div className="section-heading">
-        <div><p className="eyebrow">Selected work</p><h2 id="projects-title">Projects.</h2></div>
-        <p className="section-intro">A few products I’ve designed and built, from early product thinking through to a working interface.</p>
+        <div><p className="eyebrow">A selection of recent work</p><h2 id="project-title">Built to make<br />good ideas useful.</h2></div>
+        <p className="section-intro">Product interfaces and web experiences shaped around the people who use them.</p>
       </div>
-      <div className="project-grid">
-        {Projects.map((project, index) => {
+      <div className="case-study-list">
+        {Projects.slice(0, 4).map((project, index) => {
+          const projectName = project.title.split(" - ")[0];
           const details = caseStudyDetails[project.id];
           return (
-            <article className="project-card" key={project.id}>
-              <a className="project-image" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${project.title}, opens in a new tab`}>
-                <img src={project.img} alt={`${project.title} project preview`} loading="lazy" />
-                <span className="project-arrow" aria-hidden="true"><ArrowUpRight /></span>
+            <article className="case-study" key={project.id}>
+              <a className="case-image-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${projectName}, opens in a new tab`}>
+                <img src={project.img} alt={`${projectName} project preview`} loading="lazy" decoding="async" />
+                <span className="image-corner-label">0{index + 1} / 04</span>
               </a>
-              <div className="project-meta"><span>0{index + 1}</span><span>{project.stack}</span></div>
-              <h3>{project.title}</h3>
-              <p className="project-summary">{project.summary}</p>
-              {details && (
-                <div className="case-study-list">
-                  <div><h3>Problem</h3><p>{details.problem}</p></div>
-                  <div><h3>Approach</h3><p>{details.approach}</p></div>
-                  <div><h3>Built</h3><p>{details.built}</p></div>
-                  <div><h3>Outcome</h3><p>{details.outcome}</p></div>
+              <div className="case-content">
+                <div className="case-heading-row">
+                  <div><p className="eyebrow">Case study / 0{index + 1}</p><h3>{projectName}</h3></div>
+                  <a className="round-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`Visit ${projectName}, opens in a new tab`}><span aria-hidden="true"><ArrowUpRight /></span></a>
                 </div>
-              )}
-              <div className="project-links">
-                <span>{project.url ? "View project" : "In development"}{project.url && <> <ArrowUpRight /></>}</span>
+                <dl className="case-details">
+                  <div><dt>The challenge</dt><dd>{details.problem}</dd></div>
+                  <div><dt>The approach</dt><dd>{details.approach}</dd></div>
+                  <div><dt>What I built</dt><dd>{details.built}</dd></div>
+                  <div><dt>The outcome</dt><dd>{details.outcome}</dd></div>
+                </dl>
+                <div className="case-meta">
+                  <p className="case-stack">{project.stack}</p>
+                  <a href={project.url} target="_blank" rel="noopener noreferrer">View project <ArrowUpRight /></a>
+                </div>
               </div>
             </article>
           );
         })}
+      </div>
+      <div className="other-projects">
+        <h3>Other work</h3>
+        <ul>
+          {Projects.slice(4).map((project) => (
+            <li key={project.id}>
+              <a href={project.url} target="_blank" rel="noopener noreferrer">
+                <span>{project.title}</span><span>{project.stack}</span><ArrowUpRight />
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
     <section data-aos={aos} className="services-section" id="services" aria-labelledby="services-title">
