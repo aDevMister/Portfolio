@@ -1,7 +1,6 @@
-
 import "./App.css";
 import "aos/dist/aos.css";
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import Aos from "aos";
 import {
   Hero,
@@ -11,39 +10,27 @@ import {
   Contact,
   Footer,
 } from "./containers/index";
-import Loader from "./components/Loader";
 
 function App() {
-  const [showLoader, setShowLoader] = useState(true);
-
   useEffect(() => {
-    Aos.init({ duration: 600 });
-
-    // Hide the loader after 1.5 seconds
-    const timer = setTimeout(() => {
-      setShowLoader(false);
-    }, 1500);
-
-    // Clean up the timer
-    return () => clearTimeout(timer);
+    Aos.init({
+      duration: 600,
+      once: true,
+      disable: () =>
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    });
   }, []);
 
   return (
     <div className="App">
-      {showLoader ? (
-        <Loader />
-      ) : (
-        <>
-          <Hero aos="fade-up" />
-          <div className="container">
-            <About aos="fade-up" />
-            <WorkedAt aos="fade-up" />
-            <WorkedOn aos="fade-up" />
-            <Contact />
-            <Footer />
-          </div>
-        </>
-      )}
+      <Hero aos="fade-up" />
+      <div className="container">
+        <WorkedOn aos="fade-up" />
+        <About aos="fade-up" />
+        <WorkedAt aos="fade-up" />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   );
 }

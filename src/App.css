@@ -1,6 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap");
-
 * {
   border: 0;
   margin: 0;
@@ -11,23 +8,23 @@
 }
 
 :root {
-  --font-inter: "Inter", sans-serif;
-  --font-fira: "Fira Code", monospace;
-
-  --dark-navy: #020c1b;
-  --navy: #0a192f;
-  --light-navy: #112240;
-  --lightest-navy: #233554;
-  --navy-shadow: rgba(2, 12, 27, 0.7);
-  --dark-slate: #495670;
-  --slate: #8892b0;
-  --light-slate: #a8b2d1;
-  --lightest-slate: #ccd6f6;
-  --white: #e6f1ff;
-  --green: #64ffda;
-  --green-tint: rgba(100, 255, 218, 0.1);
-  --pink: #f57dff;
-  --blue: #57cbff;
+  --font-inter: "Helvetica Neue", Arial, sans-serif;
+  --font-fira: "SFMono-Regular", Consolas, monospace;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --dark-navy: #171b18;
+  --navy: #f5f2eb;
+  --light-navy: #ebe6dc;
+  --lightest-navy: #d7d0c3;
+  --navy-shadow: rgba(23, 27, 24, 0.55);
+  --dark-slate: #555b53;
+  --slate: #687067;
+  --light-slate: #50574f;
+  --lightest-slate: #171b18;
+  --white: #fffdf8;
+  --green: #c24f35;
+  --green-tint: rgba(194, 79, 53, 0.1);
+  --pink: #bd644c;
+  --blue: #477568;
 }
 
 html {
@@ -36,14 +33,16 @@ html {
 
 body {
   font-family: var(--font-inter);
-  background-color: var(--navy);
+  background-color: #f5f2eb;
+  color: #171b18;
+  font-size: 1.6rem;
+  line-height: 1.6;
 }
 
 p {
   color: var(--light-slate);
-  font-size: 1.5rem;
-  line-height: 2.2rem;
-  /* word-spacing: 2px; */
+  font-size: 1.6rem;
+  line-height: 1.65;
 }
 
 li {
@@ -150,9 +149,60 @@ a.animated-link:hover::after {
  } 
 
 .container {
-  max-width: 130rem;
+  max-width: 120rem;
   margin-left: auto;
   margin-right: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body,
+button,
+a {
+  font-family: var(--font-inter);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #c24f35;
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 1rem;
+  left: 1rem;
+  padding: 1rem 1.5rem;
+  color: #fffdf8;
+  background: #171b18;
+  transform: translateY(-160%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+section[id] {
+  scroll-margin-top: 9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 .Cursor--blinking {
@@ -163,11 +213,5 @@ a.animated-link:hover::after {
   p {
     line-height: 2.5rem;
     word-spacing: 0;
-  }
-}
-
-@media screen and (max-width: 1200px) and (orientation: landscape) {
-  p {
-    font-size: 1.3rem !important;
   }
 }

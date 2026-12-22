@@ -1,0 +1,70 @@
+.experience-section {
+  width: 100%;
+  max-width: none;
+  padding: 10rem 0;
+  overflow: visible;
+  scroll-margin-top: 8rem;
+}
+
+.experience-list {
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(23, 27, 24, 0.17);
+}
+
+.experience-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 2.6rem 0;
+  border-bottom: 1px solid rgba(23, 27, 24, 0.17);
+}
+
+.experience-period {
+  margin: 0;
+  color: #777d73;
+  font-family: var(--font-fira);
+  font-size: 1.1rem;
+}
+
+.experience-details h3 {
+  margin: 0 0 0.4rem;
+  color: #171b18;
+  font-family: var(--font-display);
+  font-size: 2.8rem;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.experience-company {
+  display: inline-block;
+  margin-bottom: 1.3rem;
+  color: #c24f35;
+  font-size: 1.4rem;
+}
+
+.experience-details ul {
+  display: grid;
+  gap: 0.7rem;
+  padding-left: 1.8rem;
+}
+
+.experience-details li {
+  padding-left: 0.4rem;
+  color: #687067;
+  font-size: 1.3rem;
+  line-height: 1.65;
+  list-style: disc;
+}
+
+@media (min-width: 700px) {
+  .experience-item {
+    grid-template-columns: minmax(18rem, 0.5fr) minmax(0, 1.5fr);
+    gap: 4rem;
+    padding: 3.2rem 0;
+  }
+
+  .experience-period {
+    padding-top: 0.7rem;
+  }
+}

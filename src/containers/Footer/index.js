@@ -1,30 +1,13 @@
 import './index.css';
-import { FiGithub,  FiLinkedin } from 'react-icons/fi';
-import { RiTwitterXLine } from "react-icons/ri";
+import "./modern.css";
 
-
-const Footer = () => {
-    const currentYear = new Date().getFullYear(); 
-
-    return (
-        <footer className="footer">
-            <div className="social-icons">
-                <a href="https://github.com/aDevMister" target="_blank" rel="noopener noreferrer">
-                    <FiGithub size={21} className="small-icon" />
-                </a>
-              
-                <a href="https://x.com/AbdulQudusAjape" target="_blank" rel="noopener noreferrer">
-                    <RiTwitterXLine size={21} className="small-icon" />
-                </a>
-                <a href="https://www.linkedin.com/in/abdulqudusajape/" target="_blank" rel="noopener noreferrer">
-                    <FiLinkedin size={21} className="small-icon" />
-                </a>
-            </div>
-            <p>
-                © {currentYear} AbdulQudus Ajape. All rights reserved
-            </p>
-        </footer>
-    );
-};
+const Footer = () => (
+  <footer className="footer">
+    <a className="footer-mark" href="#top" aria-label="Back to top">AA<span>.</span></a>
+    <p>Designed and built by AbdulQudus Ajape.</p>
+    <a href="#top">Back to top ↑</a>
+    <span>© {new Date().getFullYear()}</span>
+  </footer>
+);
 
 export default Footer;

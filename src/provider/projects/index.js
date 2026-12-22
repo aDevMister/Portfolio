@@ -1,5 +1,4 @@
 import purse from "../../assets/purse.png";
-import ainameit from "../../assets/ainameit.png";
 import ogSitecanvas from "../../assets/projects/og-sitecanvas.jpg";
 import ogFoundspec from "../../assets/projects/og-foundspec.jpg";
 import ogWorkproof from "../../assets/projects/og-workproof.jpg";
@@ -135,18 +134,6 @@ const Projects = [
   },
   {
     id: 11,
-    title: "AiNameIt - AI-Powered SaaS",
-    details:
-      "Served as Chief Engineer for an AI-powered platform generating unique brand names and checking domain availability. Built with Next.js, React, TypeScript, and OpenAI API. Launched MVP in 8 weeks, with 40% retention improvement.",
-    tools: "Next.js TypeScript OpenAI API Supabase Tailwind CSS Zustand",
-    repo: null,
-    url: null,
-    img: ainameit,
-    featured: true,
-    status: "development",
-  },
-  {
-    id: 12,
     title: "Purse by Tulupay",
     details:
       "Admin dashboard for managing multi-currency fiat transactions, featuring data tables, transaction monitoring, analytics visualizations, and REST API integration.",
@@ -158,7 +145,7 @@ const Projects = [
     status: "development",
   },
   {
-    id: 13,
+    id: 12,
     title: "React User Dashboard",
     details:
       "User management dashboard with CRUD operations, sorting, searching, pagination, state management, and API integration.",

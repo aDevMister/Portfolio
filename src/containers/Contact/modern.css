@@ -1,0 +1,134 @@
+.contact-section {
+  display: block;
+  width: calc(100% + 4.8rem);
+  margin: 0 -2.4rem;
+  padding: 6rem 2.4rem;
+  color: #fffdf8;
+  background: #202722;
+  text-align: left;
+  scroll-margin-top: 8rem;
+}
+
+.contact-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+}
+
+.contact-topline .eyebrow {
+  margin: 0;
+  color: #d07b63;
+}
+
+.availability-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: #d6ddd3;
+  font-family: var(--font-fira);
+  font-size: 1.05rem;
+}
+
+.contact-section h2 {
+  margin: 5rem 0;
+  color: #fffdf8;
+  font-family: var(--font-display);
+  font-size: clamp(5rem, 10vw, 10rem);
+  font-weight: 400;
+  letter-spacing: -0.075em;
+  line-height: 0.88;
+}
+
+.contact-bottom {
+  display: grid;
+  gap: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(255, 253, 248, 0.22);
+}
+
+.contact-message > p {
+  max-width: 42rem;
+  margin: 0 0 1.8rem;
+  color: #c1c9bf;
+  font-size: 1.5rem;
+}
+
+.contact-email {
+  color: #fffdf8;
+  font-size: clamp(1.6rem, 3vw, 2.3rem);
+  overflow-wrap: anywhere;
+}
+
+.contact-email span,
+.contact-socials span {
+  color: #d07b63;
+}
+
+.contact-actions {
+  display: grid;
+  justify-items: start;
+  gap: 2rem;
+}
+
+.contact-section .btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 1.4rem 1.8rem;
+  color: #171b18;
+  border: 1px solid #fffdf8;
+  border-radius: 0;
+  background: #fffdf8;
+  font-size: 1.3rem;
+}
+
+.contact-section .btn-primary:hover {
+  color: #fffdf8;
+  background: transparent;
+}
+
+.contact-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem 2.2rem;
+}
+
+.contact-socials a {
+  color: #c1c9bf;
+  font-size: 1.2rem;
+}
+
+.contact-socials a:hover,
+.contact-email:hover {
+  color: #d07b63;
+}
+
+@media (min-width: 700px) {
+  .contact-section {
+    width: calc(100% + 8rem);
+    margin-right: -4rem;
+    margin-left: -4rem;
+    padding: 8rem 4rem;
+  }
+
+  .contact-bottom {
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: end;
+  }
+
+  .contact-actions {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 550px) {
+  .contact-section {
+    width: calc(100% + 4.4rem);
+    margin-right: -2.2rem;
+    margin-left: -2.2rem;
+    padding: 5rem 2.2rem;
+  }
+}
