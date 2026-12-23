@@ -37,7 +37,7 @@ const WorkedOn = ({ aos }) => (
         <p className="section-intro">Product interfaces and web experiences shaped around the people who use them.</p>
       </div>
       <div className="case-study-list">
-        {Projects.slice(0, 4).map((project, index) => {
+        {[5, 1, 2, 3, 4, 13, 9].map((id) => Projects.find((p) => p.id === id)).filter(Boolean).map((project, index) => {
           const projectName = project.title.split(" - ")[0];
           const details = caseStudyDetails[project.id];
           return (
@@ -69,7 +69,7 @@ const WorkedOn = ({ aos }) => (
       <div className="other-projects">
         <h3>Other work</h3>
         <ul>
-          {Projects.slice(4).map((project) => (
+          {Projects.filter((p) => ![5, 1, 2, 3, 4, 13, 9].includes(p.id)).map((project) => (
             <li key={project.id}>
               <a href={project.url} target="_blank" rel="noopener noreferrer">
                 <span>{project.title}</span><span>{project.stack}</span><ArrowUpRight />

@@ -158,4 +158,4 @@ const Projects = [
   },
 ];
 
-export default Projects;
+Projects.push({ id: 13, title: "The Good Find - Curated Product Discovery", details: "A curated discovery storefront for useful, giftable and better-made products, organised into collections such as The Edit, Gifting, Home and Desk, with category browsing, curated picks and outbound product links.", tools: "Responsive Web Design Product Discovery E-commerce UX", repo: null, url: "https://discovergoodfinds.pages.dev/", img: "https://discovergoodfinds.pages.dev/assets/og-image-v3.jpg", featured: true, status: "live" }); export default Projects;
