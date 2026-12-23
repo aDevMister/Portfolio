@@ -33,7 +33,7 @@ const Hero = ({ aos }) => {
             </a>
           </div>
           <div className="hero-proof" aria-label="Experience summary">
-            <span><strong>5+</strong> years building for the web</span>
+            <span><strong>3+</strong> years building for the web</span>
             <span><strong>Full-stack</strong> product delivery</span>
             <span><strong>Remote</strong> collaboration worldwide</span>
           </div>
