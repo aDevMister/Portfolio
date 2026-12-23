@@ -110,3 +110,5 @@ const Experience = [
 ];
 
 export default Experience;
+
+Experience.unshift({id:6,title:'Freelance Frontend Engineer',company:'Freelancing',url:null,startDate:'2024',endDate:'Present',tasks:[{id:1,details:'Build premium React, Next.js and TypeScript products for founders, agencies and product teams'},{id:2,details:'Ship SaaS and fintech dashboards, AI product interfaces, marketing sites and documentation experiences'},{id:3,details:'Improve performance, SEO, accessibility and conversion through frontend architecture and reusable component systems'}],contract:'Freelance'});
