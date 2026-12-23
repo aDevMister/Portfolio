@@ -2,10 +2,8 @@ import "./index.css";
 import "./modern.css";
 import { useState } from "react";
 const resumePath = "/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf";
-
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
-
   return (
     <header className="navbar">
       <div className="top-nav-container">
@@ -33,6 +31,7 @@ const Navbar = () => {
             <li><a href="#services" onClick={() => setMenuOpen(false)}>Services</a></li>
             <li><a href="#experience" onClick={() => setMenuOpen(false)}>Experience</a></li>
             <li><a href="#about" onClick={() => setMenuOpen(false)}>About</a></li>
+            <li><a href="#books" onClick={() => setMenuOpen(false)}>Books</a></li>
             <li><a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a></li>
           </ul>
           <a
@@ -47,5 +46,4 @@ const Navbar = () => {
     </header>
   );
 };
-
 export default Navbar;
