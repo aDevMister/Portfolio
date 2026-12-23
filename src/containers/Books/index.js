@@ -3,10 +3,11 @@ import React from 'react';
 const books = [
   {
     title: 'The Practical AI Office',
-    subtitle: 'Use AI to work smarter, faster and with less busywork',
+    hook: '“Suddenly it is not AI’s reputation on the line. It is yours.”',
+    subtitle: 'AI drafts. Humans decide. Evidence ships.',
     description:
-      'A practical, no-code guide to turning AI into an everyday office system — for clearer emails, sharper reports, better meetings and work that moves without the overwhelm.',
-    points: ['Ready-to-use prompts and workflows', 'Templates, checklists and office systems', 'Built for professionals, teams and founders'],
+      'It happens in a second: a polished email with the wrong date, a report with a confident number nobody checked. This verification-first playbook helps you use AI daily — without letting it damage your credibility.',
+    points: ['217 pages · 12 chapters', 'PDF + EPUB', 'Verification-first office workflows', 'Templates & source logs'],
     price: '₦9,999',
     priceAlt: '$19',
     cover: '/books/practical-ai-office/cover-front.png',
@@ -16,10 +17,11 @@ const books = [
   },
   {
     title: 'Getting Hired Beyond Borders',
-    subtitle: 'Position yourself for remote and global opportunities',
+    hook: '“You have applied and applied. What if the problem was never you?”',
+    subtitle: 'Stop knocking on locked doors. Find the open ones.',
     description:
-      'A practical guide to getting noticed, getting interviews and getting hired beyond your local market — with a clear system for your CV, LinkedIn, applications and interviews.',
-    points: ['CV and LinkedIn positioning that travels', 'A focused remote and global job-search system', 'Interview preparation and offer confidence'],
+      'Talent alone does not open doors — access does. This honest, practical guide shows you where global employers are genuinely open to hiring you, and how to walk through with confidence.',
+    points: ['295 pages · 24 chapters', 'PDF + EPUB', 'Editable DOCX / XLSX toolkit', 'Country-by-country hiring map'],
     price: '₦14,999',
     priceAlt: '$24',
     cover: '/books/getting-hired-beyond-borders/cover-front.png',
@@ -30,37 +32,38 @@ const books = [
 ];
 
 const css = `
-.books-section{position:relative;padding:clamp(72px,10vw,128px) clamp(20px,6vw,88px);overflow:hidden;background:radial-gradient(720px 420px at 12% 0%,rgba(200,241,105,.12),transparent 62%),radial-gradient(720px 460px at 92% 18%,rgba(143,216,255,.11),transparent 62%),#07090c;color:#f4f6f8;font-family:inherit}
-.books-inner{max-width:1180px;margin:0 auto}
-.books-eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;color:#c8f169;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
-.books-eyebrow:before{content:'';width:34px;height:1px;background:#c8f169}
-.books-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:clamp(34px,5vw,56px)}
-.books-title{margin:0;font-size:clamp(42px,6.5vw,76px);line-height:.98;letter-spacing:-.045em;font-weight:850}
+.books-section{position:relative;padding:clamp(72px,10vw,120px) clamp(18px,5vw,64px);overflow:hidden;border-radius:32px;background:radial-gradient(720px 420px at 12% 0%,rgba(200,241,105,.12),transparent 62%),radial-gradient(720px 460px at 92% 18%,rgba(143,216,255,.11),transparent 62%),#07090c;color:#f4f6f8}
+.books-inner{max-width:1120px;margin:0 auto}
+.books-eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 18px;color:#c8f169;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;text-align:center}
+.books-eyebrow:before,.books-eyebrow:after{content:'';width:34px;height:1px;background:#c8f169;opacity:.7}
+.books-head{max-width:760px;margin:0 auto clamp(36px,5vw,56px);text-align:center}
+.books-title{margin:0 0 18px;font-size:clamp(42px,6.5vw,74px);line-height:.98;letter-spacing:-.045em;font-weight:850}
 .books-title span{color:#c8f169}
-.books-intro{max-width:470px;margin:0;color:rgba(244,246,248,.68);font-size:clamp(16px,1.6vw,19px);line-height:1.65}
-.books-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,34px)}
-.book-card{--accent:#c8f169;display:grid;grid-template-columns:minmax(168px,42%) 1fr;gap:clamp(22px,3vw,34px);padding:clamp(22px,3vw,34px);border:1px solid rgba(255,255,255,.1);border-radius:28px;background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:0 28px 80px rgba(0,0,0,.38);transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.books-intro{margin:0 auto;color:rgba(244,246,248,.68);font-size:clamp(16px,1.6vw,19px);line-height:1.65}
+.books-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,34px);align-items:stretch}
+.book-card{--accent:#c8f169;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(26px,3.4vw,42px) clamp(22px,3vw,38px);border:1px solid rgba(255,255,255,.1);border-radius:30px;background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.025));box-shadow:0 28px 80px rgba(0,0,0,.38);transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
 .book-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 38px 95px rgba(0,0,0,.5)}
-.book-cover{align-self:start;position:relative}
-.book-cover:before{content:'';position:absolute;inset:8% -6% -4% 8%;border-radius:18px;background:var(--accent);opacity:.18;filter:blur(26px)}
-.book-cover img{position:relative;display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:14px;box-shadow:0 24px 48px rgba(0,0,0,.52);transform:perspective(900px) rotateY(-5deg);transition:transform .4s ease}
-.book-card:hover .book-cover img{transform:perspective(900px) rotateY(0) translateY(-3px)}
-.book-kicker{margin:2px 0 12px;color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
-.book-name{margin:0 0 10px;font-size:clamp(27px,3vw,38px);line-height:1.05;letter-spacing:-.035em}
-.book-subtitle{margin:0 0 16px;color:rgba(244,246,248,.88);font-size:16px;font-weight:650;line-height:1.45}
-.book-desc{margin:0 0 18px;color:rgba(244,246,248,.62);font-size:15px;line-height:1.65}
-.book-points{display:grid;gap:9px;margin:0 0 24px;padding:0;list-style:none;color:rgba(244,246,248,.78);font-size:14px;line-height:1.45}
-.book-points li{display:flex;gap:10px}
-.book-points li:before{content:'✓';color:var(--accent);font-weight:900}
-.book-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:18px}
-.book-price{font-size:30px;font-weight:900;letter-spacing:-.03em}
+.book-cover{position:relative;display:flex;justify-content:center;align-items:center;width:100%;margin:0 auto 30px;padding:26px 12px 8px}
+.book-cover:before{content:'';position:absolute;left:50%;top:52%;width:min(300px,78%);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--accent);opacity:.16;filter:blur(42px)}
+.book-cover img{position:relative;display:block;width:min(238px,68vw);height:auto;max-width:100%;margin:0 auto;object-fit:contain;object-position:center;border-radius:12px;box-shadow:0 26px 52px rgba(0,0,0,.55);transition:transform .4s ease}
+.book-card:hover .book-cover img{transform:translateY(-4px) scale(1.015)}
+.book-kicker{margin:0 0 12px;color:var(--accent);font-size:11px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+.book-name{margin:0 0 14px;font-size:clamp(28px,3vw,39px);line-height:1.05;letter-spacing:-.035em}
+.book-hook{max-width:430px;margin:0 auto 14px;color:#fff;font-size:clamp(17px,1.8vw,20px);font-weight:700;font-style:italic;line-height:1.45}
+.book-subtitle{margin:0 0 16px;color:var(--accent);font-size:15px;font-weight:800;letter-spacing:.01em;line-height:1.45}
+.book-desc{max-width:470px;margin:0 auto 22px;color:rgba(244,246,248,.66);font-size:15px;line-height:1.68}
+.book-points{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:0 0 28px;padding:0;list-style:none}
+.book-points li{padding:8px 13px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(255,255,255,.045);color:rgba(244,246,248,.82);font-size:13px;font-weight:650;line-height:1.3}
+.book-foot{margin-top:auto;width:100%}
+.book-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:8px 12px;margin-bottom:18px}
+.book-price{font-size:32px;font-weight:900;letter-spacing:-.03em}
 .book-price-alt{color:rgba(244,246,248,.58);font-size:16px;font-weight:700}
 .book-format{width:100%;color:rgba(244,246,248,.48);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-.book-buy{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--accent);color:#0a0d08;font-size:15px;font-weight:900;text-decoration:none;transition:transform .25s ease,filter .25s ease}
+.book-buy{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:min(340px,100%);min-height:54px;padding:0 24px;border-radius:999px;background:var(--accent);color:#0a0d08;font-size:15px;font-weight:900;text-decoration:none;transition:transform .25s ease,filter .25s ease}
 .book-buy:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .book-buy:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(max-width:980px){.books-grid{grid-template-columns:1fr}.books-head{align-items:flex-start;flex-direction:column}}
-@media(max-width:620px){.book-card{grid-template-columns:1fr}.book-cover{max-width:250px}.book-buy{width:100%}}
+@media(max-width:860px){.books-grid{grid-template-columns:1fr}.book-card{max-width:620px;width:100%;margin:0 auto}}
+@media(max-width:520px){.books-section{border-radius:24px;padding-left:14px;padding-right:14px}.book-cover{padding-top:16px}.book-cover img{width:min(220px,72vw)}.book-buy{width:100%}}
 @media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover{transform:none}}
 `;
 
@@ -75,7 +78,7 @@ function Books() {
             Read. Apply. <span>Level up.</span>
           </h2>
           <p className="books-intro">
-            Two practical books drawn from real work — one to help you use AI with confidence, and one to help you compete for opportunities beyond borders.
+            Two practical books drawn from real work — one to protect your credibility while using AI, and one to help you find the doors that are actually open.
           </p>
         </div>
         <div className="books-grid">
@@ -84,16 +87,17 @@ function Books() {
               <div className="book-cover">
                 <img src={book.cover} alt={book.coverAlt} loading="lazy" />
               </div>
-              <div>
-                <p className="book-kicker">Digital book</p>
-                <h3 className="book-name">{book.title}</h3>
-                <p className="book-subtitle">{book.subtitle}</p>
-                <p className="book-desc">{book.description}</p>
-                <ul className="book-points">
-                  {book.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
+              <p className="book-kicker">Digital book</p>
+              <h3 className="book-name">{book.title}</h3>
+              <p className="book-hook">{book.hook}</p>
+              <p className="book-subtitle">{book.subtitle}</p>
+              <p className="book-desc">{book.description}</p>
+              <ul className="book-points">
+                {book.points.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+              <div className="book-foot">
                 <div className="book-meta">
                   <span className="book-price">{book.price}</span>
                   <span className="book-price-alt">/ {book.priceAlt}</span>
