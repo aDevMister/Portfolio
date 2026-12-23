@@ -1,4 +1,5 @@
 import About from './About/index';
+import Books from './Books/index';
 import Contact from './Contact/index';
 import Footer from './Footer/index';
 import Hero from './Hero/index';
@@ -11,6 +12,7 @@ export {
     About,
     WorkedAt,
     WorkedOn,
+    Books,
     Contact,
     Footer,
     Stats,
