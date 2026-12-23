@@ -1,1 +1,1 @@
-{"rewrites": [{"source": "/((?!.*\\..*).*)", "destination": "/index.html"}]}
+{"routes": [{"src": "/admin.html", "status": 404}, {"src": "/content.json", "status": 404}, {"handle": "filesystem"}, {"src": "/(.*)", "dest": "/index.html"}]}
