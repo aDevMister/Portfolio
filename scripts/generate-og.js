@@ -1,1 +1,61 @@
-/* Generates public/og-image-v2.png (1200x630) at build time. Node stdlib only. */ const fs=require('fs');const zlib=require('zlib');const W=1200,H=630,S=2;const px=new Uint8Array(W*S*H*S*3);const C={cream:[245,241,232],ink:[23,53,44],red:[212,61,42],gold:[201,154,60],sage:[214,224,211],white:[255,253,247]};function set(x,y,c){x=Math.round(x*S);y=Math.round(y*S);if(x<0||y<0||x>=W*S||y>=H*S)return;const i=(y*W*S+x)*3;px[i]=c[0];px[i+1]=c[1];px[i+2]=c[2];}function rect(x,y,w,h,c){for(let j=y;j<y+h;j+=0.5)for(let i=x;i<x+w;i+=0.5)set(i,j,c);}function circle(cx,cy,r,c,fill){for(let y=cy-r;y<=cy+r;y+=0.5)for(let x=cx-r;x<=cx+r;x+=0.5){const d=Math.hypot(x-cx,y-cy);if(fill?d<=r:Math.abs(d-r)<=2.2)set(x,y,c);}}function line(x1,y1,x2,y2,w,c){const minx=Math.min(x1,x2)-w,maxx=Math.max(x1,x2)+w,miny=Math.min(y1,y2)-w,maxy=Math.max(y1,y2)+w;const dx=x2-x1,dy=y2-y1,len2=dx*dx+dy*dy||1;for(let y=miny;y<=maxy;y+=0.5)for(let x=minx;x<=maxx;x+=0.5){let t=((x-x1)*dx+(y-y1)*dy)/len2;t=Math.max(0,Math.min(1,t));if(Math.hypot(x-(x1+t*dx),y-(y1+t*dy))<=w/2)set(x,y,c);}}const G={A:'0,1 .35,0 .7,1;.15,.66 .55,.66',B:'0,0 0,1;0,0 .42,0 .58,.16 .42,.4 0,.4;0,.4 .48,.4 .64,.66 .48,1 0,1',C:'.62,.18 .42,0 .18,.08 0,.3 0,.7 .18,.92 .42,1 .62,.82',D:'0,0 0,1;0,0 .38,0 .62,.25 .62,.75 .38,1 0,1',E:'.6,0 0,0 0,1 .6,1;0,.5 .48,.5',F:'.6,0 0,0 0,1;0,.5 .45,.5',G:'.62,.18 .42,0 .18,.08 0,.3 0,.7 .18,.92 .45,1 .64,.8 .64,.55 .38,.55',H:'0,0 0,1;.65,0 .65,1;0,.5 .65,.5',I:'.1,0 .55,0;.32,0 .32,1;.1,1 .55,1',J:'.6,0 .6,.78 .45,1 .15,1 0,.82',K:'0,0 0,1;.6,0 0,.52;.18,.38 .62,1',L:'0,0 0,1 .6,1',M:'0,1 0,0 .35,.45 .7,0 .7,1',N:'0,1 0,0 .65,1 .65,0',O:'.18,.06 .45,0 .62,.2 .62,.8 .45,1 .18,.94 0,.75 0,.25 .18,.06',P:'0,1 0,0 .45,0 .62,.2 .45,.45 0,.45',Q:'.18,.06 .45,0 .62,.2 .62,.8 .45,1 .18,.94 0,.75 0,.25 .18,.06;.4,.72 .68,1',R:'0,1 0,0 .45,0 .62,.2 .45,.45 0,.45;.35,.45 .62,1',S:'.6,.16 .4,0 .14,.08 .05,.3 .2,.48 .5,.58 .62,.76 .48,.96 .16,1 0,.84',T:'0,0 .68,0;.34,0 .34,1',U:'0,0 0,.72 .16,.96 .46,.96 .64,.72 .64,0',V:'0,0 .34,1 .68,0',W:'0,0 .16,1 .34,.35 .52,1 .68,0',X:'0,0 .65,1;.65,0 0,1',Y:'0,0 .33,.45 .66,0;.33,.45 .33,1',Z:'0,0 .65,0 0,1 .65,1','.':'.3,.9 .32,.98',',':'.32,.88 .24,1.04','&':'.58,.85 .18,.35 .3,.08 .52,.16 .2,.62 .05,.82 .22,1 .48,.9 .64,1','-':'0,.5 .55,.5','+':'.3,.2 .3,.8;0,.5 .6,.5','3':'.08,.14 .3,0 .52,.14 .48,.4 .22,.5;.22,.5 .5,.52 .6,.74 .44,.98 .14,1 .02,.86','5':'.58,0 .08,0 .05,.42 .42,.38 .6,.58 .5,.92 .15,1 0,.85','2':'.08,.18 .3,0 .55,.14 .55,.38 0,1 .62,1','0':'.18,.06 .45,0 .62,.2 .62,.8 .45,1 .18,.94 0,.75 0,.25 .18,.06'};function text(str,x,y,size,w,c){let cx=x;for(const ch of str){if(ch===' '){cx+=size*0.45;continue;}const g=G[ch];if(g){for(const part of g.split(';')){const pts=part.trim().split(' ').map(p=>p.split(',').map(Number));for(let i=0;i<pts.length-1;i++)line(cx+pts[i][0]*size,y+pts[i][1]*size,cx+pts[i+1][0]*size,y+pts[i+1][1]*size,w,c);}}cx+=size*(ch==='.'||ch===','?0.42:0.84);}return cx;}rect(0,0,W,H,C.cream);rect(872,0,328,H,C.ink);rect(872,0,8,H,C.red);for(let i=0;i<7;i++)for(let j=0;j<12;j++)circle(916+i*40,44+j*48,3,C.sage,true);circle(1036,252,118,C.gold,false);circle(1036,252,104,C.red,false);text('A',972,164,176,15,C.cream);line(948,392,1124,392,4,C.gold);text('3+ YEARS',952,424,34,5,C.cream);text('REMOTE',984,482,30,5,C.sage);rect(64,58,54,8,C.red);text('FRONTEND & PRODUCT ENGINEER',64,86,27,4.5,C.red);text('ABDULQUDUS',62,138,88,12,C.ink);text('AJAPE',62,238,88,12,C.ink);circle(452,306,11,C.red,true);text('THOUGHTFUL WEB APPS,',64,366,31,5,C.ink);text('MARKETING SITES AND',64,410,31,5,C.ink);text('PRODUCT INTERFACES.',64,454,31,5,C.ink);rect(64,522,452,52,C.ink);circle(96,548,8,C.red,true);text('OPEN TO REMOTE ROLES',118,536,20,4,C.white);text('ABDULQUDUSAJAPE.VERCEL.APP',64,592,19,3.5,C.ink);const raw=Buffer.alloc(H*(1+W*3));for(let y=0;y<H;y++){raw[y*(1+W*3)]=0;for(let x=0;x<W;x++){for(let k=0;k<3;k++){let sum=0;for(let dy=0;dy<S;dy++)for(let dx=0;dx<S;dx++)sum+=px[((y*S+dy)*W*S+(x*S+dx))*3+k];raw[y*(1+W*3)+1+x*3+k]=Math.round(sum/(S*S));}}}const table=[];for(let n=0;n<256;n++){let v=n;for(let k=0;k<8;k++)v=v&1?0xedb88320^(v>>>1):v>>>1;table[n]=v>>>0;}function crc(buf){let v=0xffffffff;for(const b of buf)v=table[(v^b)&255]^(v>>>8);return (v^0xffffffff)>>>0;}function chunk(type,data){const len=Buffer.alloc(4);len.writeUInt32BE(data.length);const body=Buffer.concat([Buffer.from(type),data]);const crcBuf=Buffer.alloc(4);crcBuf.writeUInt32BE(crc(body));return Buffer.concat([len,body,crcBuf]);}const ihdr=Buffer.alloc(13);ihdr.writeUInt32BE(W,0);ihdr.writeUInt32BE(H,4);ihdr[8]=8;ihdr[9]=2;const png=Buffer.concat([Buffer.from([137,80,78,71,13,10,26,10]),chunk('IHDR',ihdr),chunk('IDAT',zlib.deflateSync(raw,{level:9})),chunk('IEND',Buffer.alloc(0))]);fs.mkdirSync('public',{recursive:true});fs.writeFileSync('public/og-image-v2.png',png);fs.writeFileSync('public/og-image.png',png);console.log('OG image written: '+png.length+' bytes');
+/* Generates public/og-abdulqudus-ajape-v3.jpg (1200x630) at build time. */
+const path = require('path');
+const sharp = require('sharp');
+
+const svg = `
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f2e7"/>
+      <stop offset="0.58" stop-color="#f1e8d8"/>
+      <stop offset="1" stop-color="#e9dcc4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d96f4e" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d96f4e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="70" r="360" fill="url(#glow)"/>
+  <circle cx="1028" cy="300" r="238" fill="none" stroke="#173f35" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="1028" cy="300" r="178" fill="none" stroke="#d96f4e" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="3 9"/>
+  <rect x="42" y="42" width="1116" height="546" rx="28" fill="none" stroke="#173f35" stroke-opacity="0.16" stroke-width="1.5"/>
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="1028" y="382" text-anchor="middle" font-size="210" fill="#173f35">A</text>
+  </g>
+  <circle cx="1104" cy="382" r="13" fill="#d96f4e"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="84" y="92" width="46" height="5" rx="2.5" fill="#d96f4e"/>
+    <text x="146" y="106" font-size="21" font-weight="700" letter-spacing="5" fill="#b65336">FRONTEND &amp; PRODUCT ENGINEER</text>
+    <text x="82" y="214" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#173f35">AbdulQudus</text>
+    <text x="82" y="306" font-family="Georgia, 'Times New Roman', serif" font-size="88" fill="#173f35">Ajape<tspan fill="#d96f4e">.</tspan></text>
+    <text x="86" y="372" font-size="29" fill="#4c554e">I build polished, fast and accessible</text>
+    <text x="86" y="412" font-size="29" fill="#4c554e">web products people love to use.</text>
+    <g font-size="19" font-weight="700" fill="#173f35">
+      <rect x="86" y="452" width="112" height="44" rx="22" fill="#ffffff" fill-opacity="0.55" stroke="#173f35" stroke-opacity="0.18"/>
+      <text x="142" y="481" text-anchor="middle">React</text>
+      <rect x="214" y="452" width="128" height="44" rx="22" fill="#ffffff" fill-opacity="0.55" stroke="#173f35" stroke-opacity="0.18"/>
+      <text x="278" y="481" text-anchor="middle">Next.js</text>
+      <rect x="358" y="452" width="156" height="44" rx="22" fill="#ffffff" fill-opacity="0.55" stroke="#173f35" stroke-opacity="0.18"/>
+      <text x="436" y="481" text-anchor="middle">TypeScript</text>
+    </g>
+    <text x="86" y="552" font-size="20" font-weight="700" letter-spacing="2" fill="#173f35">ABDULQUDUSAJAPE.VERCEL.APP</text>
+    <g transform="translate(548 526)" fill="none" stroke="#d96f4e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 24 C14 22 24 13 27 4"/>
+      <path d="M15 4 H27 V16"/>
+    </g>
+  </g>
+</svg>`;
+
+async function main() {
+  const out = path.join(__dirname, '..', 'public', 'og-abdulqudus-ajape-v3.jpg');
+  const info = await sharp(Buffer.from(svg))
+    .jpeg({ quality: 84, mozjpeg: true, chromaSubsampling: '4:4:4' })
+    .toFile(out);
+  console.log(`OG image written: ${out} (${info.width}x${info.height}, ${Math.round(info.size / 1024)} KB)`);
+}
+
+main().catch((error) => {
+  console.error(error);
+  process.exit(1);
+});
