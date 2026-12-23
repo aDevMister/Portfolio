@@ -121,3 +121,7 @@ const WorkedOn = ({ aos }) => (
 );
 
 export default WorkedOn;
+
+caseStudyDetails[5]={problem:"Daily worship tools are scattered across apps, making prayer times, Quran reading and adhkar harder to keep in one calm routine.",approach:"Bring the essentials into one responsive, installable web app with a clear, distraction-light interface.",built:"Sunnah Companion, with prayer times, Quran reading, adhkar, stories and interactive quizzes.",outcome:"A single companion for daily worship and learning, usable across phone and desktop."};
+caseStudyDetails[9]={problem:"A makeup artist needs a premium presence that shows her work clearly and turns enquiries into bookings.",approach:"Lead with portfolio imagery, clear service catalogues and a direct booking path.",built:"Dobbiz Signature, a booking site for a Houston makeup artist specialising in bridal, soft glam and gele.",outcome:"A polished storefront that presents services and portfolio work and guides clients to book."};
+caseStudyDetails[13]={problem:"Useful products are hard to discover among endless listings, and gift buying often feels like guesswork.",approach:"Curate collections such as The Edit, Gifting, Home and Desk, with category browsing and considered picks.",built:"The Good Find, a curated discovery storefront with collections, curated picks and outbound product links.",outcome:"A calmer way to discover useful, giftable and better-made products worth finding."};
