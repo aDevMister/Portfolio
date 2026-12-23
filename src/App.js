@@ -7,9 +7,12 @@ import {
   About,
   WorkedAt,
   WorkedOn,
+  Books,
   Contact,
   Footer,
-} from "./containers/index"; import "./responsive.css"; import "./enhance";
+} from "./containers/index";
+import "./responsive.css";
+import "./enhance";
 
 function App() {
   useEffect(() => {
@@ -28,6 +31,7 @@ function App() {
         <WorkedOn aos="fade-up" />
         <About aos="fade-up" />
         <WorkedAt aos="fade-up" />
+        <Books />
         <Contact />
         <Footer />
       </div>
