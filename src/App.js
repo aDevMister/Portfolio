@@ -9,7 +9,7 @@ import {
   WorkedOn,
   Contact,
   Footer,
-} from "./containers/index";
+} from "./containers/index"; import "./responsive.css";
 
 function App() {
   useEffect(() => {
