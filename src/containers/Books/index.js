@@ -33,7 +33,7 @@ const books = [
 ];
 
 const css = `
-.books-section{position:relative;padding:clamp(72px,10vw,120px) clamp(18px,5vw,64px);overflow:hidden;border-radius:32px;background:radial-gradient(720px 420px at 12% 0%,rgba(200,241,105,.12),transparent 62%),radial-gradient(720px 460px at 92% 18%,rgba(143,216,255,.11),transparent 62%),#07090c;color:#f4f6f8}
+.books-section{order:7;position:relative;padding:clamp(72px,10vw,120px) clamp(18px,5vw,64px);overflow:hidden;border-radius:32px;background:radial-gradient(720px 420px at 12% 0%,rgba(200,241,105,.12),transparent 62%),radial-gradient(720px 460px at 92% 18%,rgba(143,216,255,.11),transparent 62%),#07090c;color:#f4f6f8}
 .books-inner{max-width:1120px;margin:0 auto}
 .books-eyebrow{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 18px;color:#c8f169;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;text-align:center}
 .books-eyebrow:before,.books-eyebrow:after{content:'';width:34px;height:1px;background:#c8f169;opacity:.7}
