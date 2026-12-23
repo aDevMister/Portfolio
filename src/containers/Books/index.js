@@ -1,4 +1,5 @@
 import React from 'react';
+import { ArrowUpRight } from '../../components/Icons';
 
 const books = [
   {
@@ -60,11 +61,13 @@ const css = `
 .book-price-alt{color:rgba(244,246,248,.58);font-size:16px;font-weight:700}
 .book-format{width:100%;color:rgba(244,246,248,.48);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .book-buy{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:min(340px,100%);min-height:54px;padding:0 24px;border-radius:999px;background:var(--accent);color:#0a0d08;font-size:15px;font-weight:900;text-decoration:none;transition:transform .25s ease,filter .25s ease}
+.book-buy .aq-icon{width:19px;height:19px;flex:none;transition:transform .25s ease}
 .book-buy:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.book-buy:hover .aq-icon{transform:translate(2px,-2px)}
 .book-buy:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media(max-width:860px){.books-grid{grid-template-columns:1fr}.book-card{max-width:620px;width:100%;margin:0 auto}}
 @media(max-width:520px){.books-section{border-radius:24px;padding-left:14px;padding-right:14px}.book-cover{padding-top:16px}.book-cover img{width:min(220px,72vw)}.book-buy{width:100%}}
-@media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy,.book-buy .aq-icon{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover,.book-buy:hover .aq-icon{transform:none}}
 `;
 
 function Books() {
@@ -104,7 +107,7 @@ function Books() {
                   <span className="book-format">Instant access via Selar</span>
                 </div>
                 <a className="book-buy" href={book.href} target="_blank" rel="noopener noreferrer" aria-label={`Buy ${book.title} on Selar`}>
-                  Buy on Selar <span aria-hidden="true">↗</span>
+                  Buy on Selar <ArrowUpRight />
                 </a>
               </div>
             </article>
