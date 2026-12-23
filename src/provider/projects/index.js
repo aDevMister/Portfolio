@@ -64,7 +64,7 @@ const Projects = [
     id: 5,
     title: "Sunnah Companion - Islamic Learning Platform",
     details:
-      "A calm Islamic companion bringing prayer times, Q,
+      "A calm Islamic companion bringing prayer times, Quran reading, adhkar, stories and interactive quizzes together in one responsive, installable web app.",
     tools: "Next.js TypeScript Supabase OpenAI API Tailwind CSS",
     repo: null,
     url: "https://sunnahcompanion.vercel.app/",
