@@ -25,7 +25,7 @@ const Hero = ({ aos }) => {
               <p className="hero-location-note">Hire a freelance frontend developer for SaaS dashboards, website redesign, bug fixes, performance and developer documentation — remote worldwide.</p>
             </div>
             <a className="hero-project" href={featuredProject.url} target="_blank" rel="noopener noreferrer" aria-label="View SiteCanvas, opens in a new tab">
-              <div className="hero-project-image"><img src={featuredProject.img} alt="SiteCanvas AI-powered Open Graph image generator for developers and founders, built with React and TypeScript" fetchpriority="high" /></div>
+              <div className="hero-project-image"><img src={featuredProject.img} alt="SiteCanvas AI-powered Open Graph generator for developers and founders, built with React and TypeScript" fetchpriority="high" /></div>
               <div className="hero-project-caption">
                 <div><span className="eyebrow">Selected work / 01</span><strong>SiteCanvas</strong></div>
                 <span className="hero-project-arrow" aria-hidden="true"><ArrowUpRight /></span>
