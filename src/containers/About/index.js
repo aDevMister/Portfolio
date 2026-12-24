@@ -4,7 +4,7 @@ import "./modern.css";
 const About = ({ aos }) => (
     <section data-aos={aos} className="about-section" id="about" aria-labelledby="about-title">
       <div className="about-kicker">
-        <p className="eyebrow">A little about me</p>
+        <p className="eyebrow">About — Frontend Engineer &amp; AI Prompt Engineer</p>
         <span aria-hidden="true">AA</span>
       </div>
       <div className="about-copy">
@@ -13,12 +13,12 @@ const About = ({ aos }) => (
         </h2>
         <div className="about-text">
           <p>
-            I’m AbdulQudus, a frontend and product engineer who enjoys taking
+            I’m AbdulQudus, a Frontend Engineer and AI Prompt Engineer who enjoys taking
             an idea from a rough brief to an interface people can use. My work
-            spans product web apps, documentation and customer-facing websites.
+            spans SaaS dashboards, fintech interfaces, AI products, landing pages, website redesign, developer documentation and customer-facing websites.
           </p>
           <p>
-            I work primarily with React, Next.js and TypeScript, bringing
+            I work primarily with JavaScript, React, Next.js and TypeScript, bringing web performance, accessibility and
             together thoughtful UI, reusable components and integrations with
             the services behind a product.
           </p>
