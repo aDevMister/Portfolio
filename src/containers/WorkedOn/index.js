@@ -11,9 +11,9 @@ const caseStudyDetails = {
 };
 
 const services = [
-  {title:"Product web apps",description:"From discovery tools to focused SaaS experiences, build the interface around a useful product flow."},
-  {title:"Marketing websites",description:"Responsive, considered websites and landing pages that make a product easier to understand."},
-  {title:"UI engineering",description:"Reusable React components, thoughtful interaction states and consistent design systems."},
+  {title:"SaaS dashboards & AI products",description:"Hire a SaaS dashboard developer for data-rich admin interfaces, fintech dashboards and AI product interfaces in JavaScript, React, Next.js and TypeScript."},
+  {title:"Landing pages & website redesign",description:"Landing page development and website redesign that make a product easier to understand, trust and buy — responsive, fast and conversion-focused."},
+  {title:"Bug fixes, performance & docs",description:"Frontend bug fixes, web performance optimisation, Core Web Vitals, SEO, accessibility, developer documentation and reusable React components."},
 ];
 
 const process = [
@@ -25,8 +25,8 @@ const process = [
 
 const skillGroups = [
   {title:"Frontend",skills:["JavaScript (ES6+)","TypeScript","React.js","Next.js","Tailwind CSS","Styled Components"]},
-  {title:"Product engineering",skills:["Supabase","RESTful APIs","Canvas API","Fabric.js","Zustand","OpenAI API"]},
-  {title:"Tools & collaboration",skills:["Git & GitHub","Figma","Postman","Vercel","Shadcn/ui","Framer Motion"]},
+  {title:"Performance & docs",skills:["Web Performance","Core Web Vitals","SEO","Accessibility","Developer Documentation","Technical Writing"]},
+  {title:"AI, SaaS & fintech",skills:["Prompt Engineering","OpenAI API","Supabase","REST APIs","SaaS Dashboards","Fintech Interfaces"]},{title:"Performance & docs",skills:["Web Performance","Core Web Vitals","SEO","Accessibility","Developer Documentation","Technical Writing"]},{title:"Tools & collaboration",skills:["Git & GitHub","Figma","Postman","Vercel","Shadcn/ui","Framer Motion"]},
 ];
 
 const WorkedOn = ({ aos }) => (
@@ -43,7 +43,7 @@ const WorkedOn = ({ aos }) => (
           return (
             <article className="case-study" key={project.id}>
               <a className="case-image-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${projectName}, opens in a new tab`}>
-                <img src={project.img} alt={`${projectName} project preview`} loading="lazy" decoding="async" />
+                <img src={project.img} alt={`${projectName} frontend product interface preview by AbdulQudus Ajape, Frontend Engineer`} loading="lazy" decoding="async" />
                 <span className="image-corner-label">0{index + 1} / 07</span>
               </a>
               <div className="case-content">
