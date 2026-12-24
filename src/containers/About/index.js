@@ -18,8 +18,8 @@ const About = ({ aos }) => (
             spans SaaS dashboards, fintech interfaces, AI products, landing pages, website redesign, developer documentation and customer-facing websites.
           </p>
           <p>
-            I work primarily with JavaScript, React, Next.js and TypeScript, bringing web performance, accessibility and
-            together thoughtful UI, reusable components and integrations with
+            I work primarily with JavaScript, React, Next.js and TypeScript, with a focus on web performance, accessibility and
+            thoughtful UI, reusable components and integrations with
             the services behind a product.
           </p>
         </div>
