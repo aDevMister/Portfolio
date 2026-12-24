@@ -7,7 +7,7 @@ const books = [
     hook: '“Suddenly it is not AI’s reputation on the line. It is yours.”',
     subtitle: 'AI drafts. Humans decide. Evidence ships.',
     description:
-      'It happens in a second: a polished email with the wrong date, a report with a confident number nobody checked. This verification-first playbook helps you use AI daily — without letting it damage your credibility.',
+      'It happens in a second: a polished email with the wrong date, a report with a confident number nobody checked. This verification-first playbook helps you use AI daily — without letting it damage your credibility. ChatGPT prompts for business, AI tools for small business and verified AI workflows.',
     points: ['217 pages · 12 chapters', 'PDF + EPUB', 'Verification-first office workflows', 'Templates & source logs'],
     price: '₦9,999',
     priceAlt: '$19',
@@ -21,14 +21,28 @@ const books = [
     hook: '“You have applied and applied. What if the problem was never you?”',
     subtitle: 'Stop knocking on locked doors. Find the open ones.',
     description:
-      'Talent alone does not open doors — access does. This honest, practical guide shows you where global employers are genuinely open to hiring you, and how to walk through with confidence.',
-    points: ['295 pages · 24 chapters', 'PDF + EPUB', 'Editable DOCX / XLSX toolkit', 'Country-by-country hiring map'],
+      'Talent alone does not open doors — access does. This honest, practical guide shows you where global employers are genuinely open to hiring you, and how to walk through with confidence. Remote jobs, international remote jobs and how to get a remote job from Nigeria or Africa.',
+    points: ['296 pages · 24 chapters', 'PDF + EPUB', 'Editable DOCX / XLSX toolkit', 'Country-by-country hiring map'],
     price: '₦14,999',
     priceAlt: '$24',
     cover: '/books/getting-hired-beyond-borders/cover-front.png',
     coverAlt: 'Front cover of Getting Hired Beyond Borders by AbdulQudus Kolapo Ajape',
     href: 'https://selar.com/21y70m0850',
     accent: '#8fd8ff',
+  },
+  {
+    title: 'The WhatsApp Business Sales Kit',
+    hook: '“How much?” Then silence.',
+    subtitle: 'Turn chats into orders, without spamming anyone.',
+    description:
+      'You sent the price. They read it. Nothing. This complete, policy-safe system gives online vendors WhatsApp Business sales scripts, customer follow-up messages and a way to sell on WhatsApp with confidence.',
+    points: ['195 pages · 15 chapters', '110 sales scripts', '10 spreadsheet trackers', '14-exercise workbook'],
+    price: '₦9,999',
+    priceAlt: '$19',
+    cover: '/books/whatsapp-business-sales-kit/cover-front.png',
+    coverAlt: 'Front cover of The WhatsApp Business Sales Kit by AbdulQudus Kolapo Ajape',
+    href: 'https://selar.com/6182e131ed',
+    accent: '#25d366',
   },
 ];
 
@@ -41,7 +55,7 @@ const css = `
 .books-title{margin:0 0 18px;font-size:clamp(42px,6.5vw,74px);line-height:.98;letter-spacing:-.045em;font-weight:850}
 .books-title span{color:#c8f169}
 .books-intro{margin:0 auto;color:rgba(244,246,248,.68);font-size:clamp(16px,1.6vw,19px);line-height:1.65}
-.books-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,34px);align-items:stretch}
+.books-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,34px);align-items:stretch}
 .book-card{--accent:#c8f169;display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(26px,3.4vw,42px) clamp(22px,3vw,38px);border:1px solid rgba(255,255,255,.1);border-radius:30px;background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.025));box-shadow:0 28px 80px rgba(0,0,0,.38);transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
 .book-card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 38px 95px rgba(0,0,0,.5)}
 .book-cover{position:relative;display:flex;justify-content:center;align-items:center;width:100%;margin:0 auto 30px;padding:26px 12px 8px}
@@ -65,7 +79,7 @@ const css = `
 .book-buy:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .book-buy:hover .aq-icon{transform:translate(2px,-2px)}
 .book-buy:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(max-width:860px){.books-grid{grid-template-columns:1fr}.book-card{max-width:620px;width:100%;margin:0 auto}}
+@media(max-width:1080px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.books-grid{grid-template-columns:1fr}.book-card{max-width:620px;width:100%;margin:0 auto}}
 @media(max-width:520px){.books-section{border-radius:24px;padding-left:14px;padding-right:14px}.book-cover{padding-top:16px}.book-cover img{width:min(220px,72vw)}.book-buy{width:100%}}
 @media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy,.book-buy .aq-icon{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover,.book-buy:hover .aq-icon{transform:none}}
 `;
@@ -75,13 +89,13 @@ function Books() {
     <section className="books-section" id="books" aria-labelledby="books-heading">
       <style>{css}</style>
       <div className="books-inner">
-        <p className="books-eyebrow">Books by AbdulQudus</p>
+        <p className="books-eyebrow">Ladder and Lantern Press</p>
         <div className="books-head">
           <h2 className="books-title" id="books-heading">
             Read. Apply. <span>Level up.</span>
           </h2>
           <p className="books-intro">
-            Two practical books drawn from real work — one to protect your credibility while using AI, and one to help you find the doors that are actually open.
+            Three practical books from Ladder and Lantern Press — protect your credibility while using AI, find the doors that are actually open, and turn WhatsApp chats into orders.
           </p>
         </div>
         <div className="books-grid">
