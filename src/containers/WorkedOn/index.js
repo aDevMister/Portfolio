@@ -7,7 +7,7 @@ const caseStudyDetails = {
   1:{problem:"Social preview images need to reflect a site’s identity and suit each platform.",approach:"Start with a website URL, extract its brand identity and refine the result in a live editor.",built:"An Open Graph image generator with platform previews and export-ready metadata.",outcome:"A clear workflow from a website URL to a share-ready social image."},
   2:{problem:"Early product ideas need structure before teams commit to building them.",approach:"Bring idea validation, scope definition and product specification into one discovery flow.",built:"A product discovery platform with structured product-spec generation.",outcome:"A considered product brief to guide the next stage of development."},
   3:{problem:"The people commissioning and delivering work need a shared view of each job.",approach:"Keep the scope, updates, approvals and billing together in one record per job.",built:"A work platform for sharing scope, photos, progress, approvals and invoices.",outcome:"A single, practical record that keeps clients and service providers aligned."},
-  4:{problem:"Creating a professional certificate calls for precise layout and a dependable export.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},5:{problem:"Daily worship tools are scattered across apps, making prayer times, Quran reading and adhkar harder to keep in one calm routine.",approach:"Bring the essentials into one responsive, installable web app with a clear, distraction-light interface.",built:"Sunnah Companion, with prayer times, Quran reading, adhkar, stories and interactive quizzes.",outcome:"A single companion for daily worship and learning, usable across phone and desktop."},9:{problem:"A makeup artist needs a premium presence that shows her work clearly and turns enquiries into bookings.",approach:"Lead with portfolio imagery, clear service catalogues and a direct booking path.",built:"Dobbiz Signature, a booking site for a Houston makeup artist specialising in bridal, soft glam and gele.",outcome:"A polished storefront that presents services and portfolio work and guides clients to book."},13:{problem:"Useful products are hard to discover among endless listings, and gift buying often feels like guesswork.",approach:"Curate collections such as The Edit, Gifting, Home and Desk, with category browsing and considered picks.",built:"The Good Find, a curated discovery storefront with collections, curated picks and outbound product links.",outcome:"A calmer way to discover useful, giftable and better-made products worth finding."},
+  4:{problem:"Creating a professional certificate calls for precise layout and a dependable export.",approach:"Use a live canvas editor for drag-and-drop layout and custom styling.",built:"A certificate generator with real-time preview and high-resolution PDF export.",outcome:"A flexible way to design and export a finished certificate."},5:{problem:"Daily worship tools are scattered across apps, making prayer times, Quran reading and adhkar harder to keep in one calm routine.",approach:"Bring the essentials into one responsive, installable web app with a clear, distraction-light interface.",built:"Sunnah Companion, with prayer times, Quran reading, adhkar, stories and interactive quizzes.",outcome:"A single companion for daily worship and learning, usable across phone and desktop."},9:{problem:"A makeup artist needs a premium presence that shows her work clearly and turns enquiries into bookings.",approach:"Lead with portfolio imagery, clear service catalogues and a direct booking path.",built:"Dobbiz Signature, a booking site for a Houston makeup artist specialising in bridal, soft glam and gele.",outcome:"A polished storefront that presents services and portfolio work and guides clients to book."},13:{problem:"Useful products are hard to discover among endless listings, and gift buying often feels like guesswork.",approach:"Curate collections such as The Edit, Gifting, Home and Desk, with category browsing and considered picks.",built:"The Good Find, a curated discovery storefront with collections, curated picks and outbound product links.",outcome:"A calmer way to discover useful, giftable and better-made products worth finding."}, 14:{problem:"A premium fragrance house needed more than a catalogue: choosing a scent and placing an order had to feel as considered as the products themselves.",approach:"Lead with editorial storytelling and scent discovery, keep the collections calm and easy to browse, and meet customers where they already buy — on WhatsApp.",built:"Réwà Scents, a responsive fragrance storefront with curated collections, product discovery, a basket and WhatsApp ordering, plus an owner admin area for running the shop.",outcome:"A premium, unhurried route from first impression to order, with the owner able to manage the storefront behind the scenes."},
 };
 
 const services = [
@@ -37,14 +37,14 @@ const WorkedOn = ({ aos }) => (
         <p className="section-intro">Product interfaces and web experiences shaped around the people who use them.</p>
       </div>
       <div className="case-study-list">
-        {[5, 1, 2, 3, 4, 13, 9].map((id) => Projects.find((p) => p.id === id)).filter(Boolean).map((project, index) => {
+        {[5, 1, 2, 3, 4, 13, 14, 9].map((id) => Projects.find((p) => p.id === id)).filter(Boolean).map((project, index) => {
           const projectName = project.title.split(" - ")[0];
           const details = caseStudyDetails[project.id];
           return (
             <article className="case-study" key={project.id}>
               <a className="case-image-link" href={project.url} target="_blank" rel="noopener noreferrer" aria-label={`View ${projectName}, opens in a new tab`}>
                 <img src={project.img} alt={`${projectName} frontend product interface preview by AbdulQudus Ajape, Frontend Engineer`} loading="lazy" decoding="async" />
-                <span className="image-corner-label">0{index + 1} / 07</span>
+                <span className="image-corner-label">0{index + 1} / 08</span>
               </a>
               <div className="case-content">
                 <div className="case-heading-row">
@@ -69,7 +69,7 @@ const WorkedOn = ({ aos }) => (
       <div className="other-projects">
         <h3>Other work</h3>
         <ul>
-          {Projects.filter((p) => ![5, 1, 2, 3, 4, 13, 9].includes(p.id)).map((project) => (
+          {Projects.filter((p) => ![5, 1, 2, 3, 4, 13, 14, 9].includes(p.id)).map((project) => (
             <li key={project.id}>
               <a href={project.url} target="_blank" rel="noopener noreferrer">
                 <span>{project.title}</span><span>{project.stack}</span><ArrowUpRight />
