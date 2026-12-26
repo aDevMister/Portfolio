@@ -15,7 +15,7 @@ const Contact = () => (
         <a className="contact-email" href="mailto:abdulqudusajape05@gmail.com">abdulqudusajape05@gmail.com <ArrowUpRight /></a>
       </div>
       <div className="contact-actions">
-        <a href="/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf" download="AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf" className="btn btn-primary">Download CV <ArrowDown /></a>
+        <a href="/abdulqudus-ajape-resume.pdf" download="abdulqudus-ajape-resume.pdf" className="btn btn-primary">Download CV <ArrowDown /></a>
         <div className="contact-socials" aria-label="Social profiles">
           <a href="https://github.com/aDevMister" target="_blank" rel="noopener noreferrer">GitHub <ArrowUpRight /></a>
           <a href="https://www.linkedin.com/in/abdulqudusajape/" target="_blank" rel="noopener noreferrer">LinkedIn <ArrowUpRight /></a>
