@@ -20,7 +20,7 @@ const Hero = ({ aos }) => {
               <p className="hero-intro">I build JavaScript, React, Next.js and TypeScript SaaS dashboards, fintech interfaces, AI products and landing pages — fast, responsive and considered, from first interface to working product.</p>
               <div className="hero-actions">
                 <a href="#project" className="btn btn-hero">Explore selected work <ArrowUpRight /></a>
-                <a href="/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf" download="AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf" className="cv-link">Download CV <ArrowDown /></a>
+                <a href="/abdulqudus-ajape-resume.pdf" download="abdulqudus-ajape-resume.pdf" className="cv-link">Download CV <ArrowDown /></a>
               </div>
               <p className="hero-location-note">Hire a freelance frontend developer for SaaS dashboards, website redesign, bug fixes, performance and developer documentation — remote worldwide.</p>
             </div>
