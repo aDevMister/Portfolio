@@ -1,7 +1,7 @@
 import "./index.css";
 import "./modern.css";
 import { useState } from "react";
-const resumePath = "/AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf";
+const resumePath = "/abdulqudus-ajape-resume.pdf";
 const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   return (
@@ -36,7 +36,7 @@ const Navbar = () => {
           </ul>
           <a
             href={resumePath}
-            download="AbdulQudus_Ajape_Frontend_Engineer_Resume.pdf"
+            download="abdulqudus-ajape-resume.pdf"
             className="btn btn-resume"
           >
             Download CV
