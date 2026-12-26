@@ -28,7 +28,7 @@ const Projects = [
     id: 2,
     title: "FoundSpec - Product Discovery",
     details:
-      "Product discovery platform that helps founders validate ideas, define scope, and generate structured product specifications before building.",
+      "Product discovery platform where people explore new launches, follow what makers are shipping, and see what the community is backingd product specifications before building.",
     tools: "React TypeScript Supabase Tailwind CSS",
     repo: null,
     url: "https://foundspec-product-di-qyq3.bolt.host/",
