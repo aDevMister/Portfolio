@@ -1,0 +1,39 @@
+# AbdulQudus Ajape
+
+> Frontend Engineer and AI Prompt Engineer with 3+ years building responsive production web applications in JavaScript, React, Next.js and TypeScript, working remotely worldwide.
+
+AbdulQudus Ajape builds SaaS dashboards, e-commerce storefronts, fintech interfaces, AI products, developer tools, landing pages, marketing sites and admin dashboards. His work focuses on clean architecture, responsive web design, API integration, web performance, accessibility and SEO.
+
+## Services
+
+- Front-end development with React, Next.js, TypeScript and JavaScript
+- Responsive web design, landing pages, marketing sites and website redesign
+- SaaS dashboards, admin dashboards and e-commerce storefronts
+- Fintech interfaces and API integration (REST APIs)
+- AI product interfaces and prompt engineering
+- Developer documentation and technical writing
+- Web performance optimisation, Core Web Vitals and SEO
+
+## Recent projects (latest first)
+
+- [Réwà Scents](https://rewa-scents.vercel.app): premium fragrance e-commerce storefront with curated collections, WhatsApp ordering and an owner admin area.
+- [ProofArk](https://proofark.vercel.app/): certificate generator.
+- [THE GOOD FIND](https://discovergoodfinds.pages.dev): independent discovery platform for tools, products, brands and ideas.
+- [FoundSpec](https://foundspec-product-di-qyq3.bolt.host/): product discovery platform for exploring launches and what makers are shipping.
+- [SiteCanvas](https://website-to-open-grap-dej5.bolt.host/): AI-powered Open Graph image generator.
+- [WorkProof](https://workproof-saas-appli-v4y2.bolt.host/): proof-of-work SaaS.
+- [Dobbiz Signature](https://dobbizsignature.vercel.app): beauty booking and e-commerce site.
+- [Adssembly](https://adssembly.vercel.app): AI content and campaign workspace for small businesses.
+- [Sunnah Companion](https://sunnahcompanion.vercel.app/): earlier project.
+
+## Links
+
+- Portfolio: https://abdulqudusajape.vercel.app/
+- Resume: https://abdulqudusajape.vercel.app/abdulqudus-ajape-resume.pdf
+- LinkedIn: https://www.linkedin.com/in/abdulqudusajape/
+- GitHub: https://github.com/aDevMister
+- Email: abdulqudusajape05@gmail.com
+
+## Availability
+
+Open to remote Frontend Engineer, React Developer, JavaScript Developer and AI Prompt Engineer roles, plus freelance and contract front-end work worldwide.
