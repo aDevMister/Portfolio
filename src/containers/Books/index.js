@@ -14,6 +14,7 @@ const books = [
     cover: '/books/practical-ai-office/cover-front.png',
     coverAlt: 'Front cover of The Practical AI Office by AbdulQudus Kolapo Ajape',
     href: 'https://selar.com/3g620092r6',
+    paystackHref: 'https://paystack.com/buy/practical-ai-office-vkfpgz',
     accent: '#c8f169',
   },
   {
@@ -28,6 +29,7 @@ const books = [
     cover: '/books/getting-hired-beyond-borders/cover-front.png',
     coverAlt: 'Front cover of Getting Hired Beyond Borders by AbdulQudus Kolapo Ajape',
     href: 'https://selar.com/21y70m0850',
+    paystackHref: 'https://paystack.com/buy/getting-hired-beyond-borders-kzrxao',
     accent: '#8fd8ff',
   },
   {
@@ -42,6 +44,7 @@ const books = [
     cover: '/books/whatsapp-business-sales-kit/cover-front.png',
     coverAlt: 'Front cover of The WhatsApp Business Sales Kit by AbdulQudus Kolapo Ajape',
     href: 'https://selar.com/6182e131ed',
+    paystackHref: 'https://paystack.com/buy/whatsapp-business-sales-kit-khlssy',
     accent: '#25d366',
   },
 ];
@@ -78,10 +81,14 @@ const css = `
 .book-buy .aq-icon{width:19px;height:19px;flex:none;transition:transform .25s ease}
 .book-buy:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .book-buy:hover .aq-icon{transform:translate(2px,-2px)}
-.book-buy:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.book-buy:focus-visible,.book-buy-secondary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.book-buy-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:min(340px,100%);min-height:48px;margin-top:12px;padding:0 22px;border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);border-radius:999px;background:transparent;color:#f4f6f8;font-size:14px;font-weight:800;text-decoration:none;transition:transform .25s ease,background .25s ease,border-color .25s ease}
+.book-buy-secondary .aq-icon{width:17px;height:17px;flex:none;transition:transform .25s ease}
+.book-buy-secondary:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--accent) 14%,transparent);border-color:var(--accent)}
+.book-buy-secondary:hover .aq-icon{transform:translate(2px,-2px)}
 @media(max-width:1080px){.books-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.books-grid{grid-template-columns:1fr}.book-card{max-width:620px;width:100%;margin:0 auto}}
-@media(max-width:520px){.books-section{border-radius:24px;padding-left:14px;padding-right:14px}.book-cover{padding-top:16px}.book-cover img{width:min(220px,72vw)}.book-buy{width:100%}}
-@media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy,.book-buy .aq-icon{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover,.book-buy:hover .aq-icon{transform:none}}
+@media(max-width:520px){.books-section{border-radius:24px;padding-left:14px;padding-right:14px}.book-cover{padding-top:16px}.book-cover img{width:min(220px,72vw)}.book-buy,.book-buy-secondary{width:100%}}
+@media(prefers-reduced-motion:reduce){.book-card,.book-cover img,.book-buy,.book-buy .aq-icon,.book-buy-secondary,.book-buy-secondary .aq-icon{transition:none}.book-card:hover,.book-card:hover .book-cover img,.book-buy:hover,.book-buy:hover .aq-icon,.book-buy-secondary:hover,.book-buy-secondary:hover .aq-icon{transform:none}}
 `;
 
 function Books() {
@@ -122,6 +129,9 @@ function Books() {
                 </div>
                 <a className="book-buy" href={book.href} target="_blank" rel="noopener noreferrer" aria-label={`Buy ${book.title} on Selar`}>
                   Buy on Selar <ArrowUpRight />
+                </a>
+                <a className="book-buy-secondary" href={book.paystackHref} target="_blank" rel="noopener noreferrer" aria-label={`Buy ${book.title} on Paystack`}>
+                  Also buy on Paystack <ArrowUpRight />
                 </a>
               </div>
             </article>
