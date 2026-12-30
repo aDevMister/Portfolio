@@ -1,6 +1,6 @@
 # AbdulQudus Ajape
 
-> Frontend Engineer and AI Prompt Engineer with 3+ years building responsive production web applications in JavaScript, React, Next.js and TypeScript, working remotely worldwide.
+> Frontend Engineer and AI Prompt Engineer with 4+ years since 2022 building responsive production web applications in JavaScript, React, Next.js and TypeScript, working remotely worldwide.
 
 AbdulQudus Ajape builds SaaS dashboards, e-commerce storefronts, fintech interfaces, AI products, developer tools, landing pages, marketing sites and admin dashboards. His work focuses on clean architecture, responsive web design, API integration, web performance, accessibility and SEO.
 
