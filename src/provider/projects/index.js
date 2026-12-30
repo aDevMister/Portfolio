@@ -139,10 +139,10 @@ const Projects = [
       "Admin dashboard for managing multi-currency fiat transactions, featuring data tables, transaction monitoring, analytics visualizations, and REST API integration.",
     tools: "Next.js Chart.js Ant Design JavaScript Tailwind CSS",
     repo: null,
-    url: null,
+    url: "https://purse.tulupay.com/",
     img: purse,
     featured: true,
-    status: "development",
+    status: "live",
   },
   {
     id: 12,
