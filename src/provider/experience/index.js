@@ -4,8 +4,8 @@ const Experience = [
     title: "Web Developer",
     company: "Toshconsult Technologies Inc.",
     url: null,
-    startDate: "April 2023",
-    endDate: "October 2023",
+    startDate: "April 2022",
+    endDate: "July 2022",
     tasks: [
       {
         id: 1,
@@ -35,8 +35,8 @@ const Experience = [
     title: "Frontend Developer",
     company: "MSME Ecosystem Ltd",
     url: "https://msmes.io/",
-    startDate: "July 2023",
-    endDate: "July 2024",
+    startDate: "July 2022",
+    endDate: "July 2023",
     tasks: [
       {
         id: 1,
@@ -71,7 +71,7 @@ const Experience = [
     title: "Chief Engineer",
     company: "AiNameIt",
     url: null,
-    startDate: "May 2024",
+    startDate: "August 2023",
     endDate: "January 2025",
     tasks: [
       {
@@ -111,4 +111,4 @@ const Experience = [
 
 export default Experience;
 
-Experience.unshift({id:6,title:'Freelance Frontend Engineer',company:'Freelancing',url:null,startDate:'2024',endDate:'Present',tasks:[{id:1,details:'Build premium React, Next.js and TypeScript products for founders, agencies and product teams'},{id:2,details:'Ship SaaS and fintech dashboards, AI product interfaces, marketing sites and documentation experiences'},{id:3,details:'Improve performance, SEO, accessibility and conversion through frontend architecture and reusable component systems'}],contract:'Freelance'});
+Experience.unshift({id:6,title:'Freelance Frontend Engineer',company:'Freelancing',url:null,startDate:'2025',endDate:'Present',tasks:[{id:1,details:'Build premium React, Next.js and TypeScript products for founders, agencies and product teams'},{id:2,details:'Ship SaaS and fintech dashboards, AI product interfaces, marketing sites and documentation experiences'},{id:3,details:'Improve performance, SEO, accessibility and conversion through frontend architecture and reusable component systems'}],contract:'Freelance'});
