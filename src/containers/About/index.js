@@ -13,7 +13,7 @@ const About = ({ aos }) => (
         </h2>
         <div className="about-text">
           <p>
-            I’m AbdulQudus, a Frontend Engineer and AI Prompt Engineer who enjoys taking
+            I’m AbdulQudus, a Frontend Engineer and AI Prompt Engineer with 4+ years of experience since 2022 who enjoys taking
             an idea from a rough brief to an interface people can use. My work
             spans SaaS dashboards, fintech interfaces, AI products, landing pages, website redesign, developer documentation and customer-facing websites.
           </p>
