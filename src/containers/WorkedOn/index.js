@@ -26,7 +26,7 @@ const process = [
 const skillGroups = [
   {title:"Frontend",skills:["JavaScript (ES6+)","TypeScript","React.js","Next.js","Tailwind CSS","Styled Components"]},
   {title:"Performance & docs",skills:["Web Performance","Core Web Vitals","SEO","Accessibility","Developer Documentation","Technical Writing"]},
-  {title:"AI, SaaS & fintech",skills:["Prompt Engineering","OpenAI API","Supabase","REST APIs","SaaS Dashboards","Fintech Interfaces"]},{title:"Performance & docs",skills:["Web Performance","Core Web Vitals","SEO","Accessibility","Developer Documentation","Technical Writing"]},{title:"Tools & collaboration",skills:["Git & GitHub","Figma","Postman","Vercel","Shadcn/ui","Framer Motion"]},
+  {title:"AI, SaaS & fintech",skills:["Prompt Engineering","OpenAI API","Supabase","REST APIs","SaaS Dashboards","Fintech Interfaces"]},{title:"Tools & collaboration",skills:["Git & GitHub","Figma","Postman","Vercel","Shadcn/ui","Framer Motion"]},
 ];
 
 const WorkedOn = ({ aos }) => (
