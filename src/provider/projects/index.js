@@ -10,8 +10,21 @@ import ogTulupaydocs from "../../assets/projects/og-tulupaydocs.jpg";
 import ogDobbiz from "../../assets/projects/og-dobbiz.jpg";
 import ogNoorspath from "../../assets/projects/og-noorspath.jpg";
 import ogDashboard from "../../assets/projects/og-dashboard.jpg";
+import ogQynvar from "../../assets/projects/og-qynvar.jpg";
 
 const Projects = [
+  {
+    id: 14,
+    title: "Qynvar - Personal Agent",
+    details:
+      "Free Nigeria-first personal agent: streaming chat, tasks, reminders and calendar, command palette with global search, plans with approval cards, document generation, voice replies, and an Academic Studio for AI and similarity checks, citation checking, humanizing and full research project generation. Installable PWA with admin and role-based access, built entirely on free tiers.",
+    tools: "TypeScript Node.js Neon Postgres Groq Gemini Tavily PWA",
+    repo: null,
+    url: "https://qynvar.vercel.app/",
+    img: ogQynvar,
+    featured: true,
+    status: "live",
+  },
   {
     id: 1,
     title: "SiteCanvas - AI Open Graph Image Generator",
