@@ -14,18 +14,6 @@ import ogQynvar from "../../assets/projects/og-qynvar.jpg";
 
 const Projects = [
   {
-    id: 14,
-    title: "Qynvar - Personal Agent",
-    details:
-      "Free Nigeria-first personal agent: streaming chat, tasks, reminders and calendar, command palette with global search, plans with approval cards, document generation, voice replies, and an Academic Studio for AI and similarity checks, citation checking, humanizing and full research project generation. Installable PWA with admin and role-based access, built entirely on free tiers.",
-    tools: "TypeScript Node.js Neon Postgres Groq Gemini Tavily PWA",
-    repo: null,
-    url: "https://qynvar.vercel.app/",
-    img: ogQynvar,
-    featured: true,
-    status: "live",
-  },
-  {
     id: 1,
     title: "SiteCanvas - AI Open Graph Image Generator",
     details:
@@ -177,3 +165,15 @@ Projects.push({ id: 13, title: "The Good Find - Curated Product Discovery", deta
 
 Projects.push({id:14,title:"Réwà Scents - Premium Fragrance E-Commerce",details:"A premium fragrance e-commerce experience with editorial storytelling, curated collections, scent discovery, basket and WhatsApp ordering, plus an owner admin area for managing the store.",tools:"React E-Commerce WhatsApp Ordering Admin Dashboard",repo:null,url:"https://rewa-scents.vercel.app",img:"https://rewa-scents.vercel.app/assets/og-preview-v2.jpg",featured:true,status:"live"});
 
+Projects.push({
+    id: 15,
+    title: "Qynvar - Personal Agent",
+    details:
+      "Free Nigeria-first personal agent: streaming chat, tasks, reminders and calendar, command palette with global search, plans with approval cards, document generation, voice replies, and an Academic Studio for AI and similarity checks, citation checking, humanizing and full research project generation. Installable PWA with admin and role-based access, built entirely on free tiers.",
+    tools: "TypeScript Node.js Neon Postgres Groq Gemini Tavily PWA",
+    repo: null,
+    url: "https://qynvar.vercel.app/",
+    img: ogQynvar,
+    featured: true,
+    status: "live",
+  });
